@@ -68,9 +68,7 @@ def prepare_data():
 
 
 def train_head_only():
-    train_df, valid_df, test_df, le = (
-        prepare_data()
-    )
+    train_df, valid_df, test_df, le = prepare_data()
 
     tokenizer = AutoTokenizer.from_pretrained(
         MODEL_NAME
@@ -98,7 +96,7 @@ def train_head_only():
     )
 
     training_args = TrainingArguments(
-        output_dir="./results",
+        output_dir="./results_head",
         num_train_epochs=1,
         per_device_train_batch_size=8,
         per_device_eval_batch_size=8,
@@ -118,8 +116,71 @@ def train_head_only():
 
     results = trainer.evaluate()
 
+    print("\nHEAD ONLY RESULTS")
+    print(results)
+
+
+def train_full_finetune():
+    train_df, valid_df, test_df, le = prepare_data()
+
+    tokenizer = AutoTokenizer.from_pretrained(
+        MODEL_NAME
+    )
+
+    model = AutoModelForSequenceClassification.from_pretrained(
+        MODEL_NAME,
+        num_labels=len(le.classes_),
+    )
+
+    # DO NOT FREEZE ANY LAYERS
+
+    train_dataset = TicketDataset(
+        train_df["text"],
+        train_df["label_id"].tolist(),
+        tokenizer,
+    )
+
+    valid_dataset = TicketDataset(
+        valid_df["text"],
+        valid_df["label_id"].tolist(),
+        tokenizer,
+    )
+
+    training_args = TrainingArguments(
+        output_dir="./results_full",
+        num_train_epochs=1,
+        per_device_train_batch_size=8,
+        per_device_eval_batch_size=8,
+        eval_strategy="epoch",
+        save_strategy="no",
+        logging_steps=20,
+    )
+
+    trainer = Trainer(
+        model=model,
+        args=training_args,
+        train_dataset=train_dataset,
+        eval_dataset=valid_dataset,
+    )
+
+    trainer.train()
+
+    results = trainer.evaluate()
+
+    print("\nFULL FINETUNE RESULTS")
     print(results)
 
 
 if __name__ == "__main__":
+    print("=" * 50)
+    print("HEAD ONLY FINE-TUNING")
+    print("=" * 50)
+
     train_head_only()
+
+    print("\n")
+    print("=" * 50)
+    print("FULL FINE-TUNING")
+    print("=" * 50)
+
+    train_full_finetune()
