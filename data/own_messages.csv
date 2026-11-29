@@ -1,0 +1,42 @@
+text,label
+text,label
+I was charged twice for my membership,billing
+Please refund the duplicate payment,billing
+My card was billed after I cancelled,billing
+I did not authorize this recent charge,billing
+My payment went through but my account is still locked,billing
+The monthly fee was deducted twice,billing
+I need a receipt for my last payment,billing
+Why was I billed for a ride I did not take?,billing
+There is an unexpected charge on my account,billing
+Please reverse the incorrect transaction,billing
+The rear tire is completely flat,bike_fault
+The chain fell off while I was riding,bike_fault
+The brakes are not working properly,bike_fault
+The bike seat keeps sliding downward,bike_fault
+The pedals are making a grinding sound,bike_fault
+The handlebars feel loose,bike_fault
+The bike cannot be unlocked,bike_fault
+The front wheel is bent,bike_fault
+The bike frame appears damaged,bike_fault
+The gears will not shift correctly,bike_fault
+The docking station is completely full,station
+The kiosk screen is unresponsive,station
+There are no bikes available at this station,station
+Several docks are offline,station
+The dock will not release a bike,station
+The station appears to have lost power,station
+The display screen is blank,station
+The station location is missing from the app,station
+The docking points are blocked,station
+The station is closed unexpectedly,station
+I cannot log into my account,account
+I forgot my password and need a reset,account
+Please update my email address,account
+My account has been locked,account
+I need to change my phone number,account
+The app says my account does not exist,account
+I cannot access my profile settings,account
+My login verification code never arrived,account
+Please help me recover my account,account
+I am unable to update my personal information,account

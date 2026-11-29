@@ -1,0 +1,1201 @@
+ticket_id,text,label
+70000,"Good morning, Please refund the overage charge from Friday. Thank you.",billing
+70001,"To whom it may concern, The dock at Bloor and Bathurst wuold not release the bike.",station
+70002,I need help with my last ride. Please advise.,bike_fault
+70003,"Hi, It was hard to push the cranks around, like something was stuck. This is the second time.",bike_fault
+70004,The wheel wobbles and the steering feels unsafe. Please advise.,bike_fault
+70005,The terminal at Riverdale Park does not accept my code. Thanks.,station
+70006,"Hello team, My student discount has disappeared from my profile. Thanks.",account
+70007,"To whom it may concern, There is a $15.00 fee on my statement that I do not recognize. Please advise.",billing
+70008,"Hi, The terminal at Riverdale Park does not accept my code. Thank you.",station
+70009,"Hi, It was hard to push the cranks around, like something was stuck. Thanks.",bike_fault
+70010,"To whom it may concern, Please change the email address on my account.",account
+70011,The sign-in screen keeps going in circles. This is the second time.,account
+70012,"Hello team, The terminal at Bloor and Bathurst does not accept my code. Thanks.",station
+70013,"To whom it may concern, There were no bikes available at Riverdale Park this morning. Thank you.",station
+70014,"To whom it may concern, The bell is missing and the handlebar is loose.",bike_fault
+70015,"Hello team, I would like to pause my plan while I am away for the summer. This is the second time.",account
+70016,"Hello team, The gears will not shift on bike 9377.",bike_fault
+70017,"Hello team, The rear tire on bike 1446 was flat when I unlocked it. Please advise.",bike_fault
+70018,"It was hard to push the cranks around, like something was stuck. This is the second time.",bike_fault
+70019,"Hello team, My credit card was billed $7.50 but the ride only lasted 29 minutes.",billing
+70020,"Good morning, The brakes on bike 3296 are squeaking and feel weak.",bike_fault
+70021,"Good morning, The front light is broken so the bike is unsafe at night. Thank you.",bike_fault
+70022,"To whom it may concern, The dock at Liberty Village would not release the bike.",station
+70023,"Good morning, I am being aksed to pay for a trip I never finished.",billing
+70024,The front light is broken so the bike is unsafe at night. Thanks.,bike_fault
+70025,"Good morning, Something rattles loudly every time I go over a bump. Thank you.",bike_fault
+70026,"Good morning, My invoice for September does not match the rides I took. Please advise.",billing
+70027,The bay where I parked the cycle never confirmed that I had returned it. My membership shows as expired but I renewed it.,station
+70028,"Hi, Please look into this as soon as possible.",bike_fault
+70029,Please look into this as soon as possible. Thank you.,bike_fault
+70030,I was charged twice for my ride on Sunday.,billing
+70031,"To whom it may concern, My student discount has dsiappeared from my profile. My credit card was billed $7.50 but the ride only lasted 31 minutes.",account
+70032,"To whom it may concern, Please look into this as soon as possible. This is the second time.",station
+70033,Can you add more docks at Harbourfront? It is always full.,station
+70034,The seat on bike 6006 will not stay up and keeps sliding down. Thank you.,bike_fault
+70035,"Hi, I never got the verification code on my phone.",account
+70036,"To whom it may concern, The stand near Union Station has an unreadable panel. Thank you.",station
+70037,"Hi, I need help with my last ride.",bike_fault
+70038,"Good morning, My membership shows as expired but I renewed it.",account
+70039,The bell is missing and the handlebar is loose. The terminal at Queen and Spadina does not accept my code. This is the second time.,bike_fault
+70040,"Good morning, Can you add more docks at Bloor and Bathurst? It is always full. This is the second time.",station
+70041,This happened again today. Thanks.,bike_fault
+70042,The chain came off during my ride. Thanks.,bike_fault
+70043,"To whom it may concern, The dock at Distillery District would not release the bike. Thank you.",station
+70044,I was charged twice for my ride on last week. This is the second time.,billing
+70045,"Hi, The chain came off during my ride. The receipt for my monthly pass shows the wrong price.",bike_fault
+70046,"Hi, The post that locks the bike clicks but never lets go. Please advise.",station
+70047,"Good morning, Please refund the overage charge from Tuesday. The chain came off during my ride.",billing
+70048,"Hi, This happened again today.",station
+70049,"Hi, This happened again today. Thanks.",bike_fault
+70050,"Hello team, The station at Liberty Village has been empty all week. The pedal fell off after I rode it for a few blocks. Thank you.",station
+70051,"To whom it may concern, Something rattles loudly every time I go over a bump. This is the second time.",bike_fault
+70052,"Good morning, Something rattles loudly every time I go over a bump. Please advise.",bike_fault
+70053,"Hello team, The rear tire on bike 9979 was flat when I unlocked it.",bike_fault
+70054,"Hi, The wheel wobbles and the steering feels unsafe. The app says my phone number is already in use. This is the second time.",bike_fault
+70055,The stand near Distillery District has an unreadable panel. Thanks.,station
+70056,I am not happy with the service. Thank you.,station
+70057,The gears will not shift on bike 2342.,bike_fault
+70058,The amount taken from my bank is hgiher than what the app promised. Please advise.,billing
+70059,The dock at Riverdale Park would not release the bike.,station
+70060,"To whom it may concern, The gears will not shift on bike 2061. Thank you.",bike_fault
+70061,The seat on bike 3064 will not stay up and keeps sliding down. Please advise.,bike_fault
+70062,"To whom it may concern, The seat on bike 6608 will not stay up and keeps sliding down. Thanks.",bike_fault
+70063,"To whom it may concern, There is a $7.50 fee on my statement that I do not recognize. This is the second time.",billing
+70064,"Good morning, How do I delete my account and my data?",account
+70065,"To whom it may concern, My membership shows as expired but I renewed it.",account
+70066,"Hi, Is it normal that my subscription cost went up without notice?",billing
+70067,"Good morning, The brakes on bike 4094 are squeaking and feel weak.",bike_fault
+70068,"Hello team, The dock light stayed red and my bike would not lock in. Thanks.",station
+70069,"Hello team, The chain came off during my ride. Please advise.",bike_fault
+70070,Something is wrong and I do not know who to ask. Thanks.,station
+70071,"Good morning, The chain came off during my ride. Thanks.",bike_fault
+70072,"Good morning, Can you add more docks at Union Station? It is always full.",station
+70073,Nothing works the way it should. Thank you.,account
+70074,Can I transfer my plan to my partner? Thanks.,account
+70075,"Hello team, The post that locks the bike clicks but never lets go.",station
+70076,The receipt for my monthly pass shows the wrong price. This is the second time.,billing
+70077,The sign-in screen keeps going in circles.,account
+70078,"Hi, The amount taken from my bank is higher than what the app promised. Please advise.",billing
+70079,"Hi, The seat on bike 9014 will not stay up and keeps sliding down. Thank you.",bike_fault
+70080,"Hi, The chain came off during my ride. This is the second time.",bike_fault
+70081,"To whom it may concern, The terminal at Distillery District does not accept my code.",station
+70082,The pedal fell off after I rode it for a few blocks. Thanks.,bike_fault
+70083,Plaese look into this as soon as possible. Thanks.,billing
+70084,"Hi, The receipt for my monthly pass shows the wrong price. Thanks.",billing
+70085,The stand near Union Station has an unreadable panel. This is the second time.,station
+70086,"Hi, The wheel wobbles and the steering feels unsafe. I am being asked to pay for a trip I never finished. Please advise.",bike_fault
+70087,"Hi, Something is wrong and I do not know who to ask.",station
+70088,"To whom it may concern, The dock light stayed red and my bike would not lock in. Thank you.",station
+70089,"Good morning, My membership shows as epxired but I renewed it. This is the second time.",account
+70090,My membership shows as expired but I renewed it. Please advise.,account
+70091,"Good morning, The amount taken from my bank is higher than what the app promised. Thank you.",billing
+70092,"Hi, I never got the verification code on my phone. Thanks.",account
+70093,"Hello team, The stand near Bloor and Bathurst has an unreadable panel. Thanks.",station
+70094,"Good morning, The bay where I parked the cycle never confirmed that I had returned it. This is the second time.",station
+70095,"Hi, The bay where I parked the cycle never confirmed that I had returned it. Please advise.",station
+70096,"Hello team, Something is wrong and I do not know who to ask. Please advise.",bike_fault
+70097,How do I delete my account and my data? Why was I charged an unlock fee when I have an annual membership? Thanks.,account
+70098,"Hi, I cancelled my pass but I was still billed this month.",billing
+70099,"Hello team, The station at High Park has been empty all week. Thanks.",station
+70100,"Hello team, I cannot log in to the app after the update. This is the second time.",account
+70101,There is a $2.50 fee on my statement that I do not recognize. Thank you.,billing
+70102,"Good morning, Can you add more docks at Union Station? It is always full. The sign-in screen keeps going in circles. This is the second time.",station
+70103,"To whom it may concern, The pedal fell off after I rode it for a few blocks.",bike_fault
+70104,"Hi, There were no bieks available at Harbourfront this morning.",station
+70105,"Good morning, This happened again today. Thank you.",billing
+70106,I walked to the corner of Harbourfront and every slot was taken. Thank you.,station
+70107,My profile name is spelled wrong.,account
+70108,"Hi, The bay where I parked the cycle never confirmed that I had returned it. This is the second time.",station
+70109,The chain came off during my ride. Thanks.,bike_fault
+70110,"Hi, The dock at Bloor and Bathurst would not release the bike. This is the second time.",station
+70111,"Good morning, The kickstand snapped and the bicycle keeps falling over. Thanks.",bike_fault
+70112,"To whom it may concern, I am not happy with the service. Please advise.",station
+70113,There is a $2.50 fee on my statement that I do not recognize. Please advise.,billing
+70114,"Hello team, This happened again today.",bike_fault
+70115,I cancelled my pass but I was still billed this month.,billing
+70116,"Good morning, Please look into this as soon as possible. Please advise.",billing
+70117,The post that locks the bike clicks but never lets go. This is the second time.,station
+70118,I was charged twice for my ride on last week. Thank you.,billing
+70119,The gears will not shift on bike 4135. Thanks.,bike_fault
+70120,"Hello team, Can you add more docks at Harbourfront? It is always full. Please advise.",station
+70121,"Good morning, The sign-in screen keeps going in circles. Thanks.",account
+70122,The rear tire on bike 2713 was flat when I unlocked it. How do I delete my account and my data? Thanks.,bike_fault
+70123,The kickstand snapped and the bicycle keeps falling over. Thank you.,bike_fault
+70124,The chain came off during my ride. Please advise.,bike_fault
+70125,"Hello team, I am being asked to pay for a trip I never finished. Thanks.",billing
+70126,Something is worng and I do not know who to ask. Please advise.,station
+70127,"Good morning, I cannot log in to the app after the update. The wheel wobbles and the steering feels unsafe.",account
+70128,"Hi, The bell is missing and the handlebar is loose.",bike_fault
+70129,The stand near Riverdale Park has an unreadable panel. This is the second time.,station
+70130,The app says my phone number is already in use.,account
+70131,"Good morning, Nothing was left to ride near Queen and Spadina during rush hour.",station
+70132,"Hi, I walked to the corner of Union Station and every slot was taken. This is the second time.",station
+70133,"Good morning, I never got the verification code on my phone. Please advise.",account
+70134,I cancelled my pass but I was still billed this month. Please advise.,billing
+70135,"Hi, I am not hpapy with the service. Thanks.",station
+70136,"To whom it may concern, This happened again today. Thank you.",station
+70137,"Hlelo team, I would like to pause my plan while I am away for the summer. Thank you.",account
+70138,"To whom it may concern, Please look into this as soon as possible. Thanks.",bike_fault
+70139,"Hello team, The stand near Distillery District has an unreadable panel.",station
+70140,"Hi, The dock at Queen and Spadina would not release the bike. Thank you.",station
+70141,The rear tire on bike 7401 was flat when I unlocked it. The station at Liberty Village is full and I could not return my bike.,bike_fault
+70142,"To whom it may concern, The deposit hold on my card has not been released yet. Please advise.",billing
+70143,"Hi, The brakes on bike 2597 are squaeking and feel weak. Thank you.",bike_fault
+70144,Please change the email address on my account.,account
+70145,"Good morning, I am being asked to pay for a trip I never finished. Thanks.",billing
+70146,"To whom it may concern, Please refund the overage charge from Tuesday. The app says my phone number is already in use. Thanks.",billing
+70147,"Hello team, The pedal fell off after I rode it for a few blocks. Please advise.",bike_fault
+70148,Please refund the overage charge from last week. Thanks.,billing
+70149,"Hi, I need help with my last ride. Pelase advise.",bike_fault
+70150,"Good morning, Something is wrong and I do not know who to ask. Thank you.",account
+70151,The pedal fell off after I rode it for a few blocks.,bike_fault
+70152,"Hi, This happened aagin today. Please advise.",station
+70153,"Good morning, I am not happy with the service.",billing
+70154,"To whom it may concern, The bay where I parked the cycle never confirmed that I had returned it. This is the second time.",station
+70155,"Hello team, I cancelled my pass but I was still billed this month. Thanks.",billing
+70156,The station at Queen and Spadina has been empty all week. Thanks.,station
+70157,"Good morning, The pedal fell off after I rode it for a few blocks. Please advise.",bike_fault
+70158,There is a $12.00 fee on my statement that I do not recognize. Please advise.,billing
+70159,"To whom it may concern, Nothing was left to ride near Distillery District during rush hour. Thanks.",station
+70160,"Hello team, The terminal at Distillery District does not accept my code. Thanks.",station
+70161,The cycle pulled to one side the whole way and I nearly fell. Thanks.,bike_fault
+70162,Is it normal that my subscription cost went up without notice?,billing
+70163,I walked to the corner of Bloor and Bathurst and every slot was taken. Thanks.,station
+70164,"Hi, It was hard to push the cranks around, like something was stuck. Thank you.",bike_fault
+70165,"Good morning, Nothing works the way it should. Please advise.",billing
+70166,"Hello team, I want to switch from a monthly pass to an annual membership. This is the second time.",account
+70167,There is a $4.00 fee on my statement that I do not recognize.,billing
+70168,The receipt for my monthly pass shows the wrong price. The gears will not shift on bike 1474. Thanks.,billing
+70169,"To whom it may concern, The kickstand snapped and the bicycle keeps falling over.",bike_fault
+70170,The deposit hold on my card has not been released yet.,billing
+70171,The bell is missing and the handlebar is loose.,bike_fault
+70172,The station at Liberty Village is full and I could not return my bike.,station
+70173,My membership shows as expired but I renewed it. Thank you.,account
+70174,My profile name is spelled wrong. Thank you.,account
+70175,"Hi, My credit card was billed $7.50 but the ride only lasted 9 minutes. This is the second time.",billing
+70176,"To whom it may concern, The sign-in screen keeps going in circles. This is the second time.",account
+70177,"Hi, The deposit hold on my card has not been released yet. This is the second time.",billing
+70178,My profile name is spelled wrong. This is the second time.,account
+70179,"Hello team, The chain came off during my ride. Thank you.",bike_fault
+70180,"Good morning, The dock at Union Station would not release the bike.",station
+70181,"Hello team, The bay where I parked the cycle never confirmed that I had returned it. Thank you.",station
+70182,"Good morning, My membership shows as expired but I renewed it. I am benig asked to pay for a trip I never finished.",account
+70183,"Good morning, I forgot my password and the reset email never arrived. Thank you.",account
+70184,The brakes on bike 3483 are squeaking and feel weak. Thanks.,bike_fault
+70185,"Good morning, I am not happy with the service. Thank you.",station
+70186,"Hi, The post that locks the bike clicks but never lets go. Thanks.",station
+70187,"Hi, Is it normal that my subscription cost went up without notice?",billing
+70188,"Hello team, The kiosk screen at Bloor and Bathurst is frozen. I was charged twice for my ride on Tuesday.",station
+70189,Something rattles loudly every time I go over a bump. Thank you.,bike_fault
+70190,I cancelled my pass but I was still billed this month. Thanks.,billing
+70191,"Good morning, Something rattles loudly every time I go over a bump.",bike_fault
+70192,Nothing works the way it should. Thanks.,bike_fault
+70193,"Hi, The kiosk screen at Queen and Spadina is frozen.",station
+70194,I walked to the corner of Queen and Spadina and every slot was taken.,station
+70195,"It was hard to push the cranks around, like something was stuck. This is the second time.",bike_fault
+70196,"Hi, My membership shows as expired but I renewed it.",account
+70197,"Hello team, Is it normal that my subscription cost went up without notice?",billing
+70198,"Good morning, The wheel wobbles and the steering feels unsafe.",bike_fault
+70199,The kickstand snapped and the bicycle keeps falling over. Thank you.,bike_fault
+70200,Something is wrong and I do not know who to ask. This is the second time.,station
+70201,I walked to the corner of Union Station and every slot was taken. Thanks.,station
+70202,"Hello team, Somebody deducted money from me again after I returned the cycle on time. The dock at Bloor and Bathurst wuold not release the bike. Thank you.",billing
+70203,The terminal at Queen and Spadina does not accept my code. Thank you.,station
+70204,"To whom it may concern, This happened again today.",station
+70205,"Hi, The dock at Bloor and Bathurst would not release the bike.",station
+70206,There is a $2.50 fee on my statement that I do not recognize. This is the second time.,billing
+70207,"Hi, I cancelled my pass but I was still billed this month.",billing
+70208,"To whom it may concern, My student discount has disappeared from my profile. Why was I charged an unlock fee when I have an annual membership?",account
+70209,"To whom it may concern, I cannot log in to the app after the update. The kiosk screen at Queen and Spadina is frozen.",account
+70210,I need help with my last ride. Thank you.,billing
+70211,The dock light stayed red and my bike would not lock in.,station
+70212,The pedal fell off after I rode it for a few blocks. How do I delete my account and my data? This is the second time.,bike_fault
+70213,"Hello team, The chain came off during my ride.",bike_fault
+70214,"Hi, Somebody deducted money from me again after I returned the cycle on time. The kickstand snapped and the bicycle keeps falling over.",billing
+70215,"Good morning, The brakes on bike 3535 are squeaking and feel weak. Please advise.",bike_fault
+70216,"Hello team, The wheel wobbles and the steering feels unsafe.",bike_fault
+70217,I cannot log in to the app after the update. Thanks.,account
+70218,The station at Distillery District has been empty all week.,station
+70219,"Hi, Why was I charged an unlock fee when I have an annual membership?",billing
+70220,"Hi, The chain came off during my ride.",bike_fault
+70221,Something rattles loudly every time I go over a bump. This is the second time.,bike_fault
+70222,"Good morning, The dock at Harbourfront would not release the bike. Thanks.",station
+70223,"Hello team, It was hard to push the cranks around, like something was stuck. Why was I charged an unlock fee when I have an annual membership? Thanks.",bike_fault
+70224,Something rattles loudly every time I go over a bump. Thanks.,bike_fault
+70225,"It was hard to push the cranks around, like something was stuck. Thank you.",bike_fault
+70226,The dock light stayed red and my bike would not lock in.,station
+70227,The sign-in screen keeps going in circles. This is the second time.,account
+70228,"Good morning, Can you add more docks at High Park? It is always full.",station
+70229,My membership shows as expired but I renewed it.,account
+70230,There is a $4.00 fee on my statement that I do not recognize. Thank you.,billing
+70231,"Hi, I cancelled my pass but I was still billed this month. Thanks.",billing
+70232,The app says my phone number is already in use.,account
+70233,"Hello team, The dock at Bloor and Bathurst would not release the bike.",station
+70234,The cycle pulled to one side the whole way and I nearly fell. My profile name is spelled wrong. Thank you.,bike_fault
+70235,"Hello team, The gears will not shift on bike 6615.",bike_fault
+70236,"Good morning, Something rattles loudly every time I go over a bump.",bike_fault
+70237,Nothing was left to ride near Rvierdale Park during rush hour. This is the second time.,station
+70238,Something rattles loudly every time I go over a bump. Please advise.,bike_fault
+70239,"Hello team, This happened again today.",bike_fault
+70240,The station at Union Station is full and I could not return my bike. Please refund the overage charge from Friday.,station
+70241,"Hi, The sign-in screen keeps going in circles. This is the second time.",account
+70242,The app says my phone number is already in use. Thank you.,account
+70243,"Good morning, The rear tire on bike 9644 was flat when I unlocked it. Plesae advise.",bike_fault
+70244,"Hi, Somebody deducted money from me again after I returned the cycle on time. Thanks.",billing
+70245,"To whom it may concern, I am being asked to pay for a trip I never finished.",billing
+70246,The pedal fell off after I rode it for a few blocks. Thank you.,bike_fault
+70247,Please refund the overage charge from Sunday. Please advise.,billing
+70248,"To whom it may concern, I cancelled my pass but I was still billed this month. Thank you.",billing
+70249,"Hello team, I was charged twice for my ride on Monday. This is the second time.",billing
+70250,My student discount has disappeared from my profile. Please advise.,account
+70251,"Hi, The receipt for my monthly pass shows the wrong price. Something rattles loudly every time I go over a bump. Thank you.",billing
+70252,My credit card was billed $15.00 but the ride only lasted 13 minutes. Thanks.,billing
+70253,"To whom it may concern, I want to switch from a monthly pass to an annual membership.",account
+70254,"To whom it may concern, I walked to the corner of Queen and Spadina and every slot was taken. Thanks.",station
+70255,"Good morning, The bay where I parked the cycle never confirmed that I had returned it.",station
+70256,"To whom it may concern, It was hard to push the cranks around, like something was stuck.",bike_fault
+70257,"Hi, This happened again today. Please advise.",account
+70258,My profile name is spelled wrong. Thank you.,account
+70259,"Good morning, The kiosk screen at Harbourfront is frozen.",station
+70260,"To whom it may concern, I want to switch from a monthly pass to an annual membership.",account
+70261,The front light is broken so the bike is unsafe at night. Please advise.,bike_fault
+70262,"Hello team, Something rattles loudly every time I go over a bump. Please advise.",bike_fault
+70263,"To whom it may concern, The post that locks the bike clicks but never lets go.",station
+70264,"Good morning, I walked to the corner of Liberty Village and every slot was taken. Thank you.",station
+70265,"Good morning, I was charged twice for my ride on Tuesday. Thank you.",billing
+70266,Something rattles loudly every time I go over a bump.,bike_fault
+70267,I am being asked to pay for a trip I never finished. This is the second time.,billing
+70268,"To whom it may concern, I never got the verfiication code on my phone. This is the second time.",account
+70269,"To whom it may concern, The front light is broken so the bike is unsafe at night.",bike_fault
+70270,"To whom it may concern, There is a $2.50 fee on my staetment that I do not recognize.",billing
+70271,"Hello team, I need help with my last ride. This is the second time.",account
+70272,"To whom it may concern, My membership shows as expired but I renewed it. Please advise.",account
+70273,The bay where I parked the cycle never confirmed that I had returned it. This is the second time.,station
+70274,"To whom it may concern, Nothing works the way it should. This is the second time.",bike_fault
+70275,The station at Harbourfront is full and I could not return my bike. My credit card was billed $4.00 but the ride only lasted 26 minutes. This is the second time.,station
+70276,I was charged twice for my ride on Saturday. Please advise.,billing
+70277,"Good morning, There is a $7.50 fee on my statement that I do not recognize.",billing
+70278,The kickstand snapped and the bicycle keeps falling over.,bike_fault
+70279,Something is wrong and I do not know who to ask.,bike_fault
+70280,The terminal at High Park does not accept my code.,station
+70281,"To whom it may concern, My invoice for May does not match the rides I took. Thanks.",billing
+70282,Please refund the overage charge from Sunday.,billing
+70283,"Hi, The terminal at Riverdale Park does not accept my code. Somebody deducted money from me again after I returned the cycle on time. Thanks.",station
+70284,My profile name is spelled wrong. Please advise.,account
+70285,I forgot my password and the reset email never arrived. Thanks.,account
+70286,"To whom it may concern, The bay where I parked the cylce never confirmed that I had returned it. Thanks.",station
+70287,"To whom it may concern, Please change the email address on my account. This is the second time.",account
+70288,Something ratltes loudly every time I go over a bump.,bike_fault
+70289,There were no bikes available at Harbourfront this morning.,station
+70290,"Hello team, The cycle pulled to one side the whole way and I nealry fell. Please advise.",bike_fault
+70291,"Hello team, The front light is broken so the bike is unsafe at night. This is the second time.",bike_fault
+70292,Please change the email address on my account. Please advise.,account
+70293,"It was hard to push the cranks around, like something was stuck. There were no bikes available at Distillery District this morning. Thank you.",bike_fault
+70294,The station at Riverdale Park is full and I could not return my bike. Thank you.,station
+70295,The pdeal fell off after I rode it for a few blocks.,bike_fault
+70296,The deposit hold on my card has not been released yet. The dock light stayed red and my bike would not lock in. Thanks.,billing
+70297,"To whom it may concern, My credit card was billed $12.00 but the ride only lasted 28 minutes. It was hard to push the cranks around, like something was stuck. This is the second time.",billing
+70298,"To whom it may concern, The wheel wobbles and the steering feels unsafe.",bike_fault
+70299,The dock at Riverdale Park would not release the bike. This is the second time.,station
+70300,"Hello team, There were no bikes available at Distillery District this morning.",station
+70301,The brakes on bike 8013 are squeaking and feel weak. Thank you.,bike_fault
+70302,"Hi, I cancelled my pass but I was still billed this month. This is the second time.",billing
+70303,"Hello team, The bell is missing and the handlebar is loose. Thank you.",bike_fault
+70304,"To whom it may concern, Why was I charged an unlock fee when I have an annual membership? Please advise.",billing
+70305,"Hi, The pedal fell off after I rode it for a few blocks. Thank you.",bike_fault
+70306,"Hi, The terminal at Liberty Village does not accept my code. Please advise.",station
+70307,The wheel wobbles and the steering feels unsafe. Thank you.,bike_fault
+70308,"To whom it may concern, The wheel wobbles and the steering feels unsafe. Please advise.",bike_fault
+70309,"Hello team, Why was I charged an unlock fee when I have an annual membership? This is the second time.",billing
+70310,"Hello team, My invoice for August does not match the rides I took. Thanks.",billing
+70311,"To whom it may concern, I would like to pause my plan while I am away for the summer.",account
+70312,"It was hard to push the cranks around, like something was stuck. Thanks.",bike_fault
+70313,"Good morning, I never got the verification code on my phone. Thank you.",account
+70314,"Hello team, I need help with my last ride. Please advise.",account
+70315,"Good morning, I was charged twice for my ride on Friday.",billing
+70316,"Good morning, The brakes on bike 9753 are squeaking and feel weak. This is the second time.",bike_fault
+70317,"Good morning, The chain came off during my ride. This is the second time.",bike_fault
+70318,"To whom it may concern, Please refund the overage charge from Sunday. Please advise.",billing
+70319,"To whom it may concern, Please refund the overage charge from Saturday. Please advise.",billing
+70320,"Hi, I cannot log in to the app after the update. This is the second time.",account
+70321,My profile name is spelled wrong. Thank you.,account
+70322,The wheel wobbles and the steering feels unsafe.,bike_fault
+70323,The bay where I parked the cycle never confirmed that I had returned it. Thanks.,station
+70324,"To whom it may concern, Something rattles loudly every time I go over a bump. I would like to pause my plan while I am away for the summer.",bike_fault
+70325,"Hello team, Something is wrong and I do not know who to ask. Please advise.",station
+70326,"Good morning, It was hard to push the cranks around, like something was stuck. Please advise.",bike_fault
+70327,Please look into this as soon as possible. Thanks.,bike_fault
+70328,Something is wrong and I do not know who to ask. Thanks.,account
+70329,"Hello team, My membership shows as expired but I renewed it. Thanks.",account
+70330,"Good morning, The front light is broken so the bike is unsafe at night. Thanks.",bike_fault
+70331,My student discount has disappeared from my profile.,account
+70332,The pedal fell off after I rode it for a few blocks. Please advise.,bike_fault
+70333,I walked to the corner of Union Station and every slot was taken. This is the second time.,station
+70334,The terminal at Union Station does not accept my code. Please advise.,station
+70335,"Good morning, The bell is missing and the handlebar is loose.",bike_fault
+70336,"Hi, The sign-in screen keeps going in circles. This is the second time.",account
+70337,"To whom it may concern, The wheel wobbles and the steering feels unsafe. This is the second time.",bike_fault
+70338,My student discount has disappeared from my profile. Thank you.,account
+70339,"To whom it may concern, Please change the email address on my account. My invoice for August does not match the rides I took.",account
+70340,"Hi, Please change the email address on my account. Thank you.",account
+70341,My student discuont has disappeared from my profile.,account
+70342,"To whom it may concern, The deposit hold on my card has not been released yet.",billing
+70343,The station at Riverdale Park is full and I could not return my bike.,station
+70344,Nothing works the way it should. This is the second time.,station
+70345,"Hi, The kickstand snapped and the bicycle keeps falling over. Thank you.",bike_fault
+70346,"To whom it may concern, The front light is broken so the bike is unsafe at night. Thnak you.",bike_fault
+70347,I cancelled my pass but I was still billed this month. The cycle pulled to one side the whole way and I nearly fell. Please advise.,billing
+70348,My invoice for August does not match the rides I took. This is the seocnd time.,billing
+70349,The terminal at Bloor and Bathurst does not accept my code. Thank you.,station
+70350,"To whom it may concern, Plaese refund the overage charge from Friday. Please advise.",billing
+70351,"Hello team, The station at Liberty Village is full and I could not return my bike. This is the second time.",station
+70352,"Good morning, My invoice for July does not match the rides I took. Thank you.",billing
+70353,"Hi, The wheel wobbles and the steering feels unsafe.",bike_fault
+70354,"Good morning, I was charged twice for my ride on Sunday. Please advise.",billing
+70355,"Hello team, The bay where I parked the cycle never confirmed that I had returned it. Thanks.",station
+70356,"To whom it may concern, It was hard to push the cranks around, like something was stuck. This is the second time.",bike_fault
+70357,"To whom it may concern, The cycle pulled to one side the whole way and I nearly fell. Thanks.",bike_fault
+70358,The cycle pulled to one side the whole way and I nearly fell. Thank you.,bike_fault
+70359,The gears will not shift on bike 8162. This is the second time.,bike_fault
+70360,The kiosk screen at Distillery District is frozen.,station
+70361,Please look into this as soon as possible. This is the second time.,billing
+70362,"Hello team, The stand near Union Station has an unreadable panel.",station
+70363,"Good morning, Please look into this as soon as possible. Please advise.",station
+70364,I never got the verification code on my phone. Please advise.,account
+70365,"Hi, The gears will not shift on bike 5564.",bike_fault
+70366,"To whom it may concern, Please change the email address on my account.",account
+70367,"Hi, I was charged twice for my ride on Friday. Please advise.",billing
+70368,I am not happy with the service. Please advise.,account
+70369,"Hello team, My invoice for September does not match the rides I took. Please advise.",billing
+70370,"To whom it may concern, Please look into this as soon as possible. This is the seocnd time.",bike_fault
+70371,The amount taken from my bank is higher than what the app promised. This is the second time.,billing
+70372,"Hello team, Can I transfer my plan to my partner? This is the second time.",account
+70373,The front light is broken so the bike is unsafe at night.,bike_fault
+70374,"Hi, The sign-in screen keeps going in circles. Thank you.",account
+70375,"Hlelo team, I cancelled my pass but I was still billed this month. Thanks.",billing
+70376,"To whom it may concern, I forgot my password and the reset email never arrived. This is the second time.",account
+70377,"Good morning, The kickstand snapped and the bicycle keeps falling over.",bike_fault
+70378,"Good morning, I am not happy with the service. Thanks.",billing
+70379,"Hello team, Can you add more docks at Harbourfront? It is always full. This is the second time.",station
+70380,I am being asked to pay for a trip I never finished.,billing
+70381,"Hi, Something rattles loudly every time I go over a bump.",bike_fault
+70382,"To whom it may concern, The pedal fell off after I rode it for a few blocks. This is the second time.",bike_fault
+70383,My credit card was billed $2.50 but the ride only lasted 34 minutes. This is the second time.,billing
+70384,"Hi, The rear tire on bike 8523 was flat when I unlocked it. Please advise.",bike_fault
+70385,Something rattles loudly every time I go over a bump. Thank you.,bike_fault
+70386,"Good morning, Please refnud the overage charge from Monday.",billing
+70387,"Hi, This happened again today.",account
+70388,The dock at Riverdale Park would not release the bike. Thanks.,station
+70389,"Hello team, The receipt for my monthly pass shows the wrong price. It was hard to push the cranks around, like something was stuck. This is the second time.",billing
+70390,"Hello team, The terminal at Bloor and Bathurst does not accept my code.",station
+70391,"Hi, The brakes on bike 5335 are squeaking and feel weak. Thanks.",bike_fault
+70392,The station at Liberty Village has been empty all week. Please advise.,station
+70393,"Good morning, The chain came off during my ride.",bike_fault
+70394,I walked to the corner of Union Station and every slot was taken.,station
+70395,"To whom it may concern, Three were no bikes available at Liberty Village this morning. This is the second time.",station
+70396,"To whom it may concern, I need help with my last ride. This is the second time.",bike_fault
+70397,My membership shows as expired but I renewed it.,account
+70398,Nothing was left to ride near Liberty Village during rush hour. Please advise.,station
+70399,"Hi, The dock at Bloor and Bathurst would not release the bike.",station
+70400,"Hi, I was charged twice for my ride on last week. Thank you.",billing
+70401,The pedal fell off after I rode it for a few blocks. Thank you.,bike_fault
+70402,"Good morning, The pedal fell off after I rode it for a few blocks. This is the second time.",bike_fault
+70403,"Hi, There is a $4.00 fee on my statement that I do not recognize. Thank you.",billing
+70404,"Good morning, The deposit hold on my card has not been released yet.",billing
+70405,"To whom it may concern, The kiosk screen at Queen and Spadina is frozen. Thanks.",station
+70406,"Hi, The rear tire on bike 7016 was flat when I unlocked it. Thank you.",bike_fault
+70407,"Hi, The station at Riverdale Park has been empty all week. Thanks.",station
+70408,The amount taken from my bank is higher than what the app promised. Please advise.,billing
+70409,"Hello team, I need help with my last ride.",station
+70410,"To whom it may concern, I cancelled my pass but I was still billed this month. This is the second time.",billing
+70411,"To whom it may concern, I forgot my password and the reset email never arrived.",account
+70412,"To whom it may concern, I want to switch from a monthly pass to an annual membership.",account
+70413,"To whom it may concern, The station at Bloor and Bathurst is full and I could not return my bike. Please advise.",station
+70414,"Good morning, The pedal fell off after I rode it for a few blocks. Thank you.",bike_fault
+70415,The deposit hold on my card has not been released yet.,billing
+70416,"Hello team, I need help with my last ride. Please advise.",station
+70417,Can you add more docks at Liberty Village? It is always full.,station
+70418,"Good morning, Nothing works the way it should. Thank you.",billing
+70419,"Good morning, This happened again today. Thank you.",station
+70420,I cancelled my pass but I was still billed this month. This is the second time.,billing
+70421,"Hi, The bell is missing and the handlebar is loose. This is the second time.",bike_fault
+70422,"Hello team, The station at Union Station is full and I could not return my bike. Thank you.",station
+70423,"Hi, I would like to pause my plan while I am away for the summer. Please advise.",account
+70424,"Hello team, The pedal fell off after I rode it for a few blocks.",bike_fault
+70425,My credit card was billed $12.00 but the ride only lasted 4 minutes.,billing
+70426,"Good morning, The brakes on bike 7053 are squeaking and feel weak. This is the second time.",bike_fault
+70427,"Hello team, I am being asked to pay for a trip I never finished. Thank you.",billing
+70428,"Hello team, My student discount has disappeared from my profile. This is the second time.",account
+70429,"Good morning, I never got the verification code on my phone.",account
+70430,"To whom it may concern, The dock light stayed red and my bike would not lock in. Plaese advise.",station
+70431,Is it normal that my subscription cost went up without notice? Thank you.,billing
+70432,I cancelled my pass but I was still billed this month.,billing
+70433,I forgot my password and the reset email never arrived.,account
+70434,"Good morning, Is it normal that my subscription cost went up without notice? Thank you.",billing
+70435,"Hello team, The deposit hold on my card has not been released yet.",billing
+70436,"To whom it may concern, I walked to the corner of Bloor and Bathurst and every slot was taken. Please advise.",station
+70437,"Hi, The front light is broken so the bike is unsafe at night. Thank you.",bike_fault
+70438,"Good morning, Something is wrong and I do not know who to ask. This is the second time.",bike_fault
+70439,"Hello team, I am not happy with the service.",bike_fault
+70440,"Good morning, The station at Liberty Village has been empty all week. My membership shows as expired but I renewed it. Thank you.",station
+70441,"To whom it may concern, The bell is missing and the handlebar is loose. Thank you.",bike_fault
+70442,"Hello team, I want to switch from a monthly pass to an annual membership.",account
+70443,"Hi, The gears will not shift on bike 9383. This is the second time.",bike_fault
+70444,"Hello team, I am not happy with the service. Please advise.",bike_fault
+70445,"Good morning, My invoice for July does not match the rides I took.",billing
+70446,"To whom it may concern, The station at High Park is full and I could not return my bike.",station
+70447,I am being asked to pay for a trip I never finished. Thank you.,billing
+70448,Nothing works the way it should.,station
+70449,"Hello team, Nothing was left to ride near Distillery District during rush hour.",station
+70450,"To whom it may concern, I want to switch from a monthly pass to an annual membership. Thank you.",account
+70451,"To whom it may concern, Why was I charged an unlock fee when I have an annual membership? Please advise.",billing
+70452,"Good morning, The amount taken from my bank is higher than what the app promised. Please advise.",billing
+70453,"To whom it may concern, The kiosk screen at High Park is frozen.",station
+70454,"Hello team, The rear tire on bike 6162 was flat when I unlocked it. Please change the email address on my account. This is the second time.",bike_fault
+70455,Nothing works the way it should. Please advise.,billing
+70456,"Good morning, Something is wrong and I do not know who to ask.",account
+70457,Can you add more docks at Union Station? It is always full. This is the second time.,station
+70458,The receipt for my monthly pass shows the wrong price. This is the second time.,billing
+70459,I was charged twice for my ride on last week.,billing
+70460,"Hello team, The sign-in screen keeps going in circles.",account
+70461,"Hi, The kiosk screen at Union Station is frozen. This is the second time.",station
+70462,The app says my phone number is already in use.,account
+70463,"Hi, The bell is missing and the handlebar is loose. My membership shows as expired but I renewed it. This is the second time.",bike_fault
+70464,I am being asked to pay for a trip I never finished. This is the second time.,billing
+70465,"Good morning, My credit card was billed $12.00 but the ride only lasted 4 minutes. Thanks.",billing
+70466,"It was hard to push the cranks around, like something was stuck. Thanks.",bike_fault
+70467,"Hi, Can you add more docks at Union Station? It is always full. I forgot my psasword and the reset email never arrived. This is the second time.",station
+70468,My invoice for August does not match the rides I took. This is the second time.,billing
+70469,"Hello team, Something rattles loudly every time I go over a bump. Thanks.",bike_fault
+70470,"Good morning, This happened again today. Thanks.",bike_fault
+70471,"Good morning, I walked to the corner of Bloor and Bathurst and every slot was taken. This is the second time.",station
+70472,"Hello team, Somebody deducted money from me again after I returned the cycle on time. Please advise.",billing
+70473,"To whom it may concern, Please change the email address on my account. This is the second time.",account
+70474,"Hello team, The front light is broken so the bike is unsafe at night. Thank you.",bike_fault
+70475,"To whom it may concern, Please chagne the email address on my account. Thanks.",account
+70476,"Hi, Please change the email address on my account. Thank you.",account
+70477,"Hi, The app says my phone number is already in use.",account
+70478,"Hi, It was hard to push the cranks around, like something was stuck. This is the second time.",bike_fault
+70479,"Good morning, The sign-in screen keeps going in circles.",account
+70480,"Hello team, The amount taken from my bank is higher than what the app promised.",billing
+70481,"To whom it may concern, It was hard to push the cranks around, like something was stuck. Thanks.",bike_fault
+70482,I was charged twice for my ride on Sunday. This is the second time.,billing
+70483,"To whom it may concern, The front light is broken so the bike is unsafe at night.",bike_fault
+70484,The deposit hold on my card has not been released yet. Thanks.,billing
+70485,"Hi, Nothing works the way it should.",account
+70486,"Hello team, Why was I charged an unlock fee when I have an annual membership? Can you add more docks at Harbourfront? It is always full. Thanks.",billing
+70487,The seat on bike 5783 will not stay up and keeps sliding down. Thanks.,bike_fault
+70488,"To whom it may concern, Can I transfer my plan to my partner?",account
+70489,"To whom it may concern, My credit card was billed $15.00 but the ride only lasted 23 minutes. I want to switch from a monthly pass to an annual membership. Please advise.",billing
+70490,"Hi, The dock light stayed red and my bike would not lock in. The wheel wobbles and the steering feels unsafe. This is the second time.",station
+70491,"To whom it may concern, The front light is broken so the bike is unsafe at night. Thanks.",bike_fault
+70492,"Hi, Can you add more docks at Distillery District? It is always full. Thanks.",station
+70493,The station at Queen and Spadina is full and I could not return my bike.,station
+70494,"To whom it may concern, The app says my phone number is already in use. Please advise.",account
+70495,"Good morning, I walked to the corner of Riverdale Park and every slot was taken. Please advise.",station
+70496,The kiosk screen at Queen and Spadina is frozen.,station
+70497,"Hello team, The wheel wobbles and the steering feels unsafe. Thanks.",bike_fault
+70498,I cancelled my pass but I was still billed this month. Thank you.,billing
+70499,"Hello team, I was charged twice for my ride on Tuesday.",billing
+70500,"To whom it may concern, I would like to pause my plan while I am away for the summer.",account
+70501,"To whom it may concern, The kickstand snapped and the bicycle keeps falling over. This is the second time.",bike_fault
+70502,"Good morning, My profile name is spelled wrong. Can you add more docks at Harbourfront? It is always full. Please advise.",account
+70503,"Hi, The wheel wobbles and the steering feels unsafe.",bike_fault
+70504,"Hi, There is a $15.00 fee on my statement that I do not recognize.",billing
+70505,The rear tire on bike 5066 was flat when I unlocked it.,bike_fault
+70506,"It was hard to push the carnks around, like something was stuck.",bike_fault
+70507,The deposit hold on my card has not been released yet. There were no bikes available at Harbourfront this morning. Thanks.,billing
+70508,"Hi, It was hard to push the cranks around, like somehting was stuck.",bike_fault
+70509,"To whom it may concern, The station at Bloor and Bathurst has been empty all week. Thank you.",station
+70510,"To whom it may concern, The rear tire on bike 1648 was flat when I unlocked it. This is the second time.",bike_fault
+70511,"To whom it may concern, The seat on bike 4107 will not stay up and keeps sliding down. Thanks.",bike_fault
+70512,How do I delete my account and my data? Thanks.,account
+70513,The receipt for my monthly pass shows the wrong price.,billing
+70514,This happened again today. Thank you.,bike_fault
+70515,How do I delete my account and my data?,account
+70516,"Good morning, The chain came off during my ride. This is the second time.",bike_fault
+70517,"Good morning, The dock light stayed red and my bike would not lock in.",station
+70518,The rear tire on bike 7644 was flat when I unlocked it. Thanks.,bike_fault
+70519,I need help with my last ride. This is the second time.,billing
+70520,"Hello team, The dock light stayed red and my bike would not lock in.",station
+70521,Can I transfer my plan to my partner? This is the second time.,account
+70522,"Hi, Can I transfer my plan to my partner? This is the second time.",account
+70523,"Good morning, The dock at Queen and Spadina would not release the bike.",station
+70524,I am not happy with the service. Thanks.,bike_fault
+70525,"To whom it may concern, The post that locks the bike clicks but never lets go. Thanks.",station
+70526,"Hello team, Can I transfer my plan to my partner? Please advise.",account
+70527,I never got the verification code on my phone.,account
+70528,"To whom it may concern, It was hard to push the cranks around, like something was stuck. Thank you.",bike_fault
+70529,"Hi, Please change the email address on my account.",account
+70530,The terminal at Distillery District does not accept my code. Please advise.,station
+70531,"Hi, My membership shows as expired but I renewed it. The bell is missing and the handlebar is loose.",account
+70532,"Good morning, The amount taken from my bank is higher than what the app promised.",billing
+70533,"Hello team, I would like to pause my plan while I am away for the summer.",account
+70534,"Hi, Can you add more docks at Riverdale Park? It is always full. Thanks.",station
+70535,"Hi, The amount taken from my bank is higher than what the app promised. Thank you.",billing
+70536,"Hi, The seat on bike 7803 will not stay up and keeps sliding down. Thank you.",bike_fault
+70537,"Good morning, There is a $2.50 fee on my statement that I do not recognize. Thanks.",billing
+70538,The terminal at High Park does not accept my code. This is the second time.,station
+70539,"To whom it may concern, The stand near Riverdale Park has an unreadable panel. Thank you.",station
+70540,I am not happy with the service. Thanks.,station
+70541,"Good morning, Can I transfer my plan to my partner?",account
+70542,"Hello team, Nothing was left to ride near Distillery District during rush hour. Somebody deducted money from me again after I returned the cycle on time. This is the second time.",station
+70543,"Hello team, I am being asked to pay for a trip I never finished. This is the second time.",billing
+70544,The dock at High Park would not release the bike. Thank you.,station
+70545,"Good morning, It was hard to push the cranks around, like something was stuck. The amount taken from my bank is higher than what the app promised. Please advise.",bike_fault
+70546,"To whom it may concern, Why was I charged an unlock fee when I have an annual membership? This is the second time.",billing
+70547,"Hi, The gears will not shift on bike 2612. Please advise.",bike_fault
+70548,The wheel wobbles and the steering feels unsafe. Thank you.,bike_fault
+70549,My membership shows as expired but I renewed it.,account
+70550,"Hello team, I want to switch from a monthly pass to an annual membership.",account
+70551,Why was I charged an unlock fee when I have an annual membership?,billing
+70552,"Good morning, The cycle pulled to one side the whole way and I nearly fell.",bike_fault
+70553,"To whom it may concern, My student discount has disappeared from my profile. Please advise.",account
+70554,Nothing was left to ride near Distillery District during rush hour. The sign-in screen keeps going in circles. Please advise.,station
+70555,Please look into this as soon as possible. Thank you.,account
+70556,I need help with my last ride.,station
+70557,"Hi, Please refund the overage charge from Sunday. Tahnk you.",billing
+70558,"Hello team, It was hard to push the cranks around, like something was stuck. Thank you.",bike_fault
+70559,"Hi, The cycle pulled to one side the whole way and I nearly fell. Thank you.",bike_fault
+70560,"Good morning, I want to switch from a monthly pass to an annual membership.",account
+70561,The chain came off during my ride. Thank you.,bike_fault
+70562,Nothing works the way it should. This is the second time.,billing
+70563,"To whom it may concern, The station at Bloor and Bathurst has been empty all week.",station
+70564,"Hello team, The gears will not shift on bike 9348.",bike_fault
+70565,"Hello team, The kickstnad snapped and the bicycle keeps falling over. This is the second time.",bike_fault
+70566,"To whom it may concern, My profile name is spelled wrong.",account
+70567,Plesae look into this as soon as possible. Thanks.,station
+70568,I walked to the corner of Riverdale Park and every slot was taken.,station
+70569,The app says my phone number is already in use. Please advise.,account
+70570,"Good morning, Nothing was left to ride near Distillery District during rush hour. Please advise.",station
+70571,"Good morning, I forgot my password and the reset email never arrived. The chain came off during my ride. Please advise.",account
+70572,"To whom it may concern, The stand near Bloor and Bathurst has an unreadable panel.",station
+70573,"Hello team, I am not happy with the service. This is the second time.",station
+70574,The rear tire on bike 9023 was flat when I unlocked it. This is the second time.,bike_fault
+70575,"To whom it may concern, Somebody deducted money from me again after I returned the cycle on time.",billing
+70576,The gears will not shift on bike 4425.,bike_fault
+70577,"To whom it may concern, Please refund the overage charge from Tuesday. Thanks.",billing
+70578,"To whom it may concern, The receipt for my monthly pass shows the wrong price.",billing
+70579,"Good morning, The kiosk screen at Queen and Spadina is frozen. Thank you.",station
+70580,The stand near High Park has an unreadable panel.,station
+70581,My credit card was billed $2.50 but the ride only lasted 23 minutes.,billing
+70582,"Hello team, Somebody deducted money from me again after I returned the cycle on time.",billing
+70583,"Good morning, The stand near Liberty Village has an unreadable panel. The front light is broken so the bike is unsafe at night. Please advise.",station
+70584,"Hello team, Something rattles loudly every time I go over a bump.",bike_fault
+70585,"To whom it may concern, The terminal at Bloor and Bathurst does not accept my code. Thank you.",station
+70586,"Hi, I am being asked to pay for a trip I never finished. This is the second time.",billing
+70587,My student discount has disappeared from my profile. This is the second time.,account
+70588,"To whom it may concern, The kickstand snapped and the bicycle keeps falling over.",bike_fault
+70589,"Hi, Something rattles loudly every time I go over a bump. There is a $15.00 fee on my statement that I do not recognize. Thank you.",bike_fault
+70590,"Hello team, The bell is missing and the handlebar is loose. I cancelled my pass but I was still billed this month. Please advise.",bike_fault
+70591,"Hi, The kiosk screen at Harbourfront is frozen. This is the second time.",station
+70592,"Hi, I want to switch from a monthly pass to an annual membership. Please advise.",account
+70593,"Hi, There is a $15.00 fee on my statement that I do not recognize.",billing
+70594,"Good morning, Please refund the overage charge from Monday. Thanks.",billing
+70595,Please refund the overage charge from Friday. Thanks.,billing
+70596,"Hi, The dock light stayed red and my bike would not lock in. Please advise.",station
+70597,The front light is broken so the bike is unsafe at night. The terminal at Liberty Village does not accept my code. Thank you.,bike_fault
+70598,Can I transfer my plan to my partner? This is the second time.,account
+70599,"Good morning, Why was I charged an unlock fee when I have an annual membership? My profile name is spelled wrong. Thank you.",billing
+70600,"Good morning, The bell is missing and the handlebar is loose. Please advise.",bike_fault
+70601,"To whom it may concern, Nothing was left to ride near Distillery District during rush hour. Thanks.",station
+70602,"To whom it may concern, The bell is missing and the handlebar is loose. I would like to pause my plan while I am away for the summer. This is the second time.",bike_fault
+70603,The kickstand snapped and the bicycle keeps falling over.,bike_fault
+70604,"Good morning, My membership shows as expired but I renewed it. Please advise.",account
+70605,Something rattles loudly every time I go over a bump.,bike_fault
+70606,"Hi, My student discount has disappeared from my profile. The chain came off during my ride. Thank you.",account
+70607,"Hello team, Please refund the overage charge from Friday. Thanks.",billing
+70608,"Good morning, Can you add more docks at Liberty Village? It is always full. Please advise.",station
+70609,"Good morning, I walked to the corner of Distillery District and every slot was taken. The chain came off during my ride. Thanks.",station
+70610,"Good morning, My membership shows as expired but I renewed it. Please advise.",account
+70611,"Hi, Somebody deducted money from me again after I returned the cycle on time. Nothing was left to ride near Harbourfront during rush hour. This is the second time.",billing
+70612,"Hi, This happened again today. This is the second time.",account
+70613,"Hello team, Nothing was left to ride near Bloor and Bathurst during rush hour.",station
+70614,"To whom it may concern, My membership shows as expired but I renewed it. Thank you.",account
+70615,The station at High Park has been emtpy all week.,station
+70616,"To whom it may concern, The kickstand snapped and the bicycle keeps falling over.",bike_fault
+70617,"Hello team, There were no bikes available at Bloor and Bathurst this morning. This is the second time.",station
+70618,The seat on bike 2472 will not stay up and keeps sliding down. Thank you.,bike_fault
+70619,"To whom it may concern, Nothing works the way it should. This is the second time.",billing
+70620,The terminal at Liberty Village does not accept my code.,station
+70621,"Hi, Please change the email address on my account.",account
+70622,"Hi, I would like to pause my plan while I am away for the summer. Thank you.",account
+70623,"Hello team, The cycle pulled to one side the whole way and I nearly fell. Please advise.",bike_fault
+70624,"To whom it may concern, There were no bikes available at Queen and Spadina this morning.",station
+70625,"To whom it may concern, The bay where I parked the cycle never confirmed that I had returned it.",station
+70626,"To whom it may concern, The geras will not shift on bike 2439. The amount taken from my bank is higher than what the app promised. This is the second time.",bike_fault
+70627,"Good morning, Please look into this as soon as possible. Please advise.",station
+70628,"Good morning, My membership shows as expired but I renewed it. This is the second time.",account
+70629,Something rattles loudly every time I go over a bump. Thank you.,bike_fault
+70630,"Good morning, Something is wrong and I do not know who to ask.",bike_fault
+70631,Nothing was left to ride near High Park during rush hour. This is the second time.,station
+70632,How do I delete my account and my data? This is the second time.,account
+70633,"Hello team, Can you add more docks at Union Station? It is always full. This is the second time.",station
+70634,"Hello team, I cannot log in to the app after the update.",account
+70635,"Hello team, I wuold like to pause my plan while I am away for the summer. This is the second time.",account
+70636,"Hi, The kiosk screen at Liberty Village is frozen. Please advise.",station
+70637,"Good morning, The kiosk screen at Liberty Village is frozen.",station
+70638,My invoice for July does not match the rides I took. This is the second time.,billing
+70639,The wheel wobbles and the steering feels unsafe. I walked to the corner of Harbourfront and every slot was taken. Thank you.,bike_fault
+70640,"Good morning, Please change the email address on my account. Thank you.",account
+70641,"Good morning, The rear tire on bike 1051 was flat when I unlocked it. This is the second time.",bike_fault
+70642,"Hi, The amount taken from my bank is higher than what the app promised. Thanks.",billing
+70643,"To whom it may concern, The receipt for my monthly pass shows the wrong price. Thank you.",billing
+70644,"To whom it may concern, My credit card was billed $7.50 but the ride only lasted 31 minutes. This is the second time.",billing
+70645,"Hello team, The bay where I parked the cycle never confirmed that I had returned it.",station
+70646,"To whom it may concern, I would like to pause my plan while I am away for the summer.",account
+70647,The chain came off during my ride. Why was I charged an unlock fee when I have an annual membership? Thank you.,bike_fault
+70648,"Good morning, Nothing was left to ride near High Park during rush hour. This is the second time.",station
+70649,My invoice for August does not match the rides I took.,billing
+70650,The app says my phone number is already in use. This is the second time.,account
+70651,"To whom it may concern, I need help with my last ride.",account
+70652,"To whom it may concern, It was hard to push the cranks around, like something was stuck. My membership shows as expired but I renewed it. Thanks.",bike_fault
+70653,"To whom it may concern, The bell is missing and the handlebar is loose. Please advise.",bike_fault
+70654,"To whom it may concern, I never got the verification code on my phone. This is the second time.",account
+70655,Please refund the overage charge from last week. This is the second time.,billing
+70656,"Hello team, My profile name is spelled wrong.",account
+70657,"Hi, How do I delete my account and my data? I walked to the corner of High Park and every slot was taken.",account
+70658,"Hi, I am not happy with the service.",account
+70659,I forgot my password and the reset email never arrived. Thanks.,account
+70660,"Hello team, The cylce pulled to one side the whole way and I nearly fell. Please advise.",bike_fault
+70661,"Good morning, Please look into this as soon as possible. This is the second time.",station
+70662,The wheel wobbles and the steering feels unsafe.,bike_fault
+70663,The rear tire on bike 1817 was flat when I unlocked it. Please advise.,bike_fault
+70664,I would like to pause my plan while I am away for the summer.,account
+70665,"Hi, Is it normal that my subscription cost went up without notice? Please advise.",billing
+70666,"Hi, The kickstand snapped and the bicycle keeps falling over. Thank you.",bike_fault
+70667,"To whom it may concern, I cannot log in to the app after the update.",account
+70668,"To whom it may concern, My profile name is spelled wrong. This is the second time.",account
+70669,The cycle pulled to one side the whole way and I nearly fell. I am being asked to pay for a trip I never finished.,bike_fault
+70670,"Hello team, Please look into this as soon as possible. This is the second time.",account
+70671,"Hello team, Please change the email address on my account. Please advise.",account
+70672,The post that locks the bike clicks but never lets go. I cannot log in to the app after the update.,station
+70673,"Hi, Nothing was left to ride near Queen and Spadina during rush hour. This is the second time.",station
+70674,"Good morning, The pedal fell off after I rode it for a few blocks. I am being asked to pay for a trip I never finished. Thanks.",bike_fault
+70675,There is a $4.00 fee on my statement that I do not recognize. Thanks.,billing
+70676,"Good morning, The front light is broken so the bike is unsafe at night.",bike_fault
+70677,"Hi, The wheel wobbles and the steering feels unsafe. Please advise.",bike_fault
+70678,Nothing works the way it should. Thank you.,billing
+70679,"Good morning, I cancelled my pass but I was still billed this month. Please advise.",billing
+70680,"Hi, The brakes on bike 3566 are squeaking and feel weak. Please advise.",bike_fault
+70681,"Hi, The brakes on bike 2639 are squeaking and feel weak. Please advise.",bike_fault
+70682,Can you add more docks at Riverdale Park? It is always full.,station
+70683,"Hello team, The bay where I parked the cycle never confirmed that I had returned it. Thank you.",station
+70684,"Hello team, The brakes on bike 6208 are squeaking and feel weak. Thank you.",bike_fault
+70685,The terminal at Riverdale Park does not accept my code.,station
+70686,"Hi, I want to switch from a monthly pass to an annual membership. I am being asked to pay for a trip I never finished.",account
+70687,"Good morning, The wheel wobbles and the steering feels unsafe. This is the second time.",bike_fault
+70688,"Hlelo team, The bay where I parked the cycle never confirmed that I had returned it.",station
+70689,I never got the verification code on my phone.,account
+70690,Why was I charged an unlock fee when I have an annual membership? Please advise.,billing
+70691,I need help with my last ride. Thanks.,station
+70692,"To whom it may concern, There were no bikes available at Distillery Ditsrict this morning. My invoice for June does not match the rides I took. Thanks.",station
+70693,"To whom it may concern, The brakes on bike 1224 are squeaking and feel weak. This is the second time.",bike_fault
+70694,"Hi, There were no bikes available at Liberty Village this morning.",station
+70695,"Good morning, My student discount has disappeared from my profile. Thank you.",account
+70696,The stand near Harbourfront has an unreadable panel. Thank you.,station
+70697,"It was hard to push the cranks around, like something was stuck.",bike_fault
+70698,"Good morning, Nothing works the way it should. Thanks.",station
+70699,The station at Harbourfront is full and I could not return my bike. Please advise.,station
+70700,"To whom it may concern, The wheel wobbles and the setering feels unsafe. Thank you.",bike_fault
+70701,"To whom it may concern, Is it normal that my subscription cost went up without notice?",billing
+70702,"To whom it may concern, I would like to pause my plan while I am away for the summer.",account
+70703,The kickstand snapped and the bicycle keeps falling over. Thank you.,bike_fault
+70704,"Good morning, The bell is missing and the handlebar is loose. Thank you.",bike_fault
+70705,"Hi, The rear tire on bike 8251 was flat when I unlocked it. This is the second time.",bike_fault
+70706,The gears will not shift on bike 9782.,bike_fault
+70707,"To whom it may concern, The station at Distillery District is full and I could not return my bike.",station
+70708,"To whom it may concern, The pedal fell off after I rode it for a few blocks. Thank you.",bike_fault
+70709,"Hello team, Something is wrong and I do not know who to ask. Thank you.",bike_fault
+70710,Please look into this as soon as possible. Thanks.,billing
+70711,"Good morning, Can I transfer my plan to my partner?",account
+70712,"Hi, My credit card was billed $15.00 but the ride only lasted 17 minutes. Thanks.",billing
+70713,"Good morning, I am not happy with the service.",account
+70714,"Hello team, There is a $12.00 fee on my statement that I do not recognize. Thanks.",billing
+70715,"Hello team, The brakes on bike 8491 are squeaking and feel weak. Please advise.",bike_fault
+70716,The station at Harbourfront is full and I could not return my bike. I want to switch from a monthly pass to an annual membership. Thanks.,station
+70717,"Hi, The station at Distillery District has been empty all week. Please advise.",station
+70718,"Good morning, The station at Queen and Spadina is full and I could not return my bike.",station
+70719,"Good morning, I am being asked to pay for a trip I never finished. Thanks.",billing
+70720,My profile name is spelled wrong. Please advise.,account
+70721,There were no bieks available at High Park this morning. Please advise.,station
+70722,This happened again today.,account
+70723,"To whom it may concern, Can I transfer my plan to my partner?",account
+70724,"Hi, Can you add more docks at Distillery District? It is always full. Please advise.",station
+70725,How do I delete my account and my data? Thank you.,account
+70726,"To whom it may concern, I forgot my password and the reset email never arrived. Please advise.",account
+70727,"To whom it may concern, I walked to the corner of Union Station and every slot was taken. This is the second time.",station
+70728,"Hello team, I walked to the corner of Distillery District and every slot was taken. This is the second time.",station
+70729,"To whom it may concern, The front light is broken so the bike is unsafe at night. This is the second time.",bike_fault
+70730,The gears will not shift on bike 9576. Thank you.,bike_fault
+70731,"Hi, The station at Union Station is full and I could not return my bike. Thank you.",station
+70732,The dock at High Park would not release the bike. Please advise.,station
+70733,"To whom it may concern, Please refund the overage charge from last week. Thanks.",billing
+70734,The amount taken from my bank is higher than what the app promised. Thank you.,billing
+70735,"Good morning, The pedal fell off after I rode it for a few blocks.",bike_fault
+70736,The brakes on bike 5639 are squeaking and feel weak.,bike_fault
+70737,"Good morning, The terminal at Distillery District does not accept my code.",station
+70738,The sign-in screen keeps going in circles. Thank you.,account
+70739,"Hi, The gears will not shift on bike 3194. Thank you.",bike_fault
+70740,Can I transfer my plan to my partner? This is the second time.,account
+70741,The bell is missing and the handlebar is loose.,bike_fault
+70742,The dock lgiht stayed red and my bike would not lock in. This is the second time.,station
+70743,Why was I charged an unlock fee when I have an annual membership?,billing
+70744,I am not happy with the service. Thanks.,station
+70745,"Hi, The wheel wobbles and the steering feels unsafe. Please advise.",bike_fault
+70746,"Hello team, I forgot my password and the reset email never arrived.",account
+70747,"Good morning, The amount taken from my bank is higher than what the app promised.",billing
+70748,"Good morning, The kickstand snapped and the bicycle keeps falling over. This is the second time.",bike_fault
+70749,"To whom it may concern, My student discount has disappeared from my profile. Thank you.",account
+70750,"Hi, The kiosk screen at Riverdale Park is frozen.",station
+70751,"Good morning, I am being asked to pay for a trip I never finished. This is the second time.",billing
+70752,"To whom it may concern, The app says my phone number is already in use. This is the second time.",account
+70753,"Hello team, Why was I charged an unlock fee when I have an annual membership?",billing
+70754,I am being asked to pay for a trip I never finished. Please advise.,billing
+70755,"To whom it may concern, My credit card was billed $4.00 but the ride only lasted 11 minutes. This is the second time.",billing
+70756,"To whom it may concern, Something is wrong and I do not know who to ask. Please advise.",station
+70757,"Hello team, My student discount has disappeared from my profile.",account
+70758,"Good morning, How do I deelte my account and my data? Please advise.",account
+70759,The bay where I parked the cycle never confirmed that I had returned it. Thank you.,station
+70760,"To whom it may concern, Please change the email address on my account. The deposit hold on my card has not been released yet. Thanks.",account
+70761,The sign-in screen keeps going in circles. The bay where I parked the cylce never confirmed that I had returned it.,account
+70762,"Good morning, The pedal fell off after I rode it for a few blocks.",bike_fault
+70763,I need help with my last ride. Please advise.,station
+70764,"Hello team, Please look into this as soon as possible.",account
+70765,"To whom it may concern, Something is wrong and I do not know who to ask. This is the second time.",bike_fault
+70766,Please refund the overage charge from Sunday. Thank you.,billing
+70767,"To whom it may concern, I forgot my password and the reset email never arrived. Thanks.",account
+70768,There is a $12.00 fee on my statement that I do not recognize. Thanks.,billing
+70769,"Hi, The dock light stayed red and my bike would not lock in.",station
+70770,Can I transfer my plan to my partner? This is the second time.,account
+70771,I need help with my last ride. Thank you.,station
+70772,"Hello team, The station at Queen and Spadina is full and I could not return my bike. Thank you.",station
+70773,"Good morning, The seat on bike 5609 will not stay up and keeps sliding down. Thank you.",bike_fault
+70774,"Hello team, The wheel wobbles and the steering feels unsafe. Please change the email address on my account. Thank you.",bike_fault
+70775,The bay where I parked the cycle never confirmed that I had returned it. How do I delete my account and my data? Thanks.,station
+70776,"Hi, The dock light stayed red and my bike would not lock in. Thank you.",station
+70777,"Hello team, The station at Harbourfront is full and I could not return my bike.",station
+70778,"Hello team, The station at Distillery District is full and I could not return my bike. Please advise.",station
+70779,I cannot log in to the app after the update. This is the second time.,account
+70780,I walked to the corner of Union Station and every slot was taken. How do I delete my account and my data? Thanks.,station
+70781,"Hello team, Nothing works the way it should.",station
+70782,"Good morning, I cannot log in to the app after the update. Thank you.",account
+70783,The kiosk screen at Queen and Spadina is frozen. Pelase advise.,station
+70784,"To whom it may concern, The wheel wobbles and the steering feels unsafe. Thanks.",bike_fault
+70785,"Hi, I walked to the croner of Harbourfront and every slot was taken. This is the second time.",station
+70786,"Hello team, I never got the verification code on my phone.",account
+70787,Nothing wroks the way it should. Thanks.,account
+70788,This happened again today. Thanks.,billing
+70789,"It was hard to push the cranks around, like something was stuck. This is the second time.",bike_fault
+70790,"To whom it may concern, Please refund the overage charge from Monday.",billing
+70791,"Good morning, It was hard to push the cranks around, like something was stuck. Thanks.",bike_fault
+70792,"Good morning, The bell is missing and the handlebar is loose. Thank you.",bike_fault
+70793,I am not happy with the service. Thanks.,billing
+70794,"Hello team, My student discount has disappeared from my profile. This is the second time.",account
+70795,"Hi, The bay where I parked the cycle never confirmed that I had returned it. Thank you.",station
+70796,"Hi, Something is wrong and I do not know who to ask. Thank you.",bike_fault
+70797,"To whom it may concern, The station at Union Station is full and I could not return my bike. This is the second time.",station
+70798,"Hello team, There is a $15.00 fee on my statement that I do not recognize. Thank you.",billing
+70799,"To whom it may concern, The bell is missing and the handlebar is loose. Please advise.",bike_fault
+70800,The dock at Bloor and Bathurst would not release the bike. This is the second time.,station
+70801,"Hi, The station at Riverdale Park has been empty all week. Thank you.",station
+70802,"Hi, Nothing was left to ride near Harbourfront during rush hour. Please advise.",station
+70803,"Hello team, The cycle pulled to one side the whole way and I nearly fell. Please advise.",bike_fault
+70804,Please refund the overage charge from Friday.,billing
+70805,The front light is broken so the bike is unsafe at night. This is the second time.,bike_fault
+70806,I walked to the corner of Harbourfornt and every slot was taken. Please advise.,station
+70807,"Hello team, I cannot log in to the app after the update. Thanks.",account
+70808,"Good morning, Please change the email address on my account. Thanks.",account
+70809,"Good morning, My profile name is spelled wrong.",account
+70810,"To whom it may concern, The bell is missing and the handlebar is loose. Please advise.",bike_fault
+70811,"Good morning, My student discount has disappeared from my profile. Thanks.",account
+70812,"To whom it may concern, Please change the email address on my account. Thanks.",account
+70813,"Hello team, The pedal fell off after I rode it for a few blocks. This is the second time.",bike_fault
+70814,"Good morning, Why was I charged an unlock fee when I have an annual membership?",billing
+70815,"Hello team, This happened again today. Thanks.",billing
+70816,"Good morning, There were no bikes available at Harbourfront this morning.",station
+70817,Please change the email address on my account.,account
+70818,"Hi, The cycle pulled to one side the whole way and I nearly fell. Please advise.",bike_fault
+70819,"To whom it may concern, I want to switch from a monthly pass to an annual membership. Thank you.",account
+70820,"Good morning, Is it normal that my subscription cost went up without notice?",billing
+70821,"Good morning, The terminal at Harbourfront does not accept my code. This is the second time.",station
+70822,I am being asked to pay for a trip I never finished. This is the second time.,billing
+70823,"To whom it may concern, The stand near Distillery District has an unreadable panel. Thank you.",station
+70824,"To whom it may concern, Please refund the overage charge from Friday. I cannot log in to the app after the update. This is the second time.",billing
+70825,Something is wrong and I do not know who to ask. This is the second time.,station
+70826,"Hi, The seat on bike 3550 will not stay up and keeps sliding down. This is the second time.",bike_fault
+70827,"To whom it may concern, Can you add more docks at Union Station? It is always full. My student discount has disappeared from my profile.",station
+70828,My student discount has disappeared from my profile.,account
+70829,"Hello team, The rear tire on bike 6243 was flat when I unlocked it. Please advise.",bike_fault
+70830,"To whom it may concern, The app says my phone number is alerady in use. Thank you.",account
+70831,"Good morning, The kickstand snapped and the bicycle keeps falling over.",bike_fault
+70832,"Hi, The front light is broken so the bike is unsafe at night. I am being asked to pay for a trip I never finished.",bike_fault
+70833,I cancelled my pass but I was still billed this month.,billing
+70834,"Hello team, I was charged twice for my ride on Friday. Thank you.",billing
+70835,"Hello team, There is a $4.00 fee on my statement that I do not recognize. Thank you.",billing
+70836,"Hi, My prfoile name is spelled wrong. Thank you.",account
+70837,My credit card was billed $15.00 but the ride only lasted 13 minutes. Please advise.,billing
+70838,The bay where I parked the cycle never confirmed that I had returned it. Thanks.,station
+70839,Please look into this as soon as possible. Thanks.,station
+70840,The dock at Distillery District would not release the bike. Thank you.,station
+70841,"Hi, The rear tire on bike 4249 was flat when I unlocked it.",bike_fault
+70842,"Hello team, I need help with my last ride. Thanks.",billing
+70843,"Good morning, Somebody deducted money from me again after I returned the cycle on time. Thank you.",billing
+70844,"Hello team, I am not happy with the service. Thank you.",station
+70845,"Good morning, I would like to pause my plan while I am away for the summer. Thanks.",account
+70846,The wheel wobbles and the steering feels unsafe. This is the second time.,bike_fault
+70847,Something rattles loudly every time I go over a bump.,bike_fault
+70848,"Hello team, Can I transfer my plan to my partner? This is the second time.",account
+70849,"Hi, Nothing works the way it should. Please advise.",billing
+70850,"To whom it may concern, I am not happy with the service. This is the second time.",station
+70851,"Hi, I forgot my password and the reset email never arrived. Thank you.",account
+70852,The wheel wobbles and the steering feels unsafe. This is the second time.,bike_fault
+70853,"Good morning, The chain came off duirng my ride. Thank you.",bike_fault
+70854,"To whom it may concern, The pedal fell off after I rode it for a few blocks. Please advise.",bike_fault
+70855,"To whom it may concern, The station at Liberty Village has been empty all week. Thanks.",station
+70856,"Hello team, I never got the verification code on my phone.",account
+70857,The kiosk screen at Union Station is frozen. Thanks.,station
+70858,I need help with my last ride. Thank you.,bike_fault
+70859,The gears will not shift on bike 8129.,bike_fault
+70860,The stand near Distillery District has an unreadable panel. This is the second time.,station
+70861,The post that locks the bike clicks but never lets go. Is it normal that my subscription cost went up without notice?,station
+70862,"Hi, I cancelled my pass but I was still billed this month. Thank you.",billing
+70863,"Hi, I walked to the corner of High Park and every slot was taken. Thank you.",station
+70864,"Hi, Something is wrong and I do not know who to ask.",station
+70865,Is it normal that my subscription cost went up without notice? Thank you.,billing
+70866,"Good morning, The kiosk screen at Harbourfront is frozen. I never got the verification code on my phone. Please advise.",station
+70867,"Good morning, The deposit hold on my card has not been released yet. Please advise.",billing
+70868,The deposit hold on my card has not been released yet.,billing
+70869,"To whom it may concern, Nothing was left to ride near Bloor and Bathurst during rush hour. This is the second time.",station
+70870,Nothing was left to ride near Bloor and Bathurst during rush hour. The cycle pulled to one side the whole way and I nearly fell. Thanks.,station
+70871,"Hi, The terminal at High Park does not accept my code.",station
+70872,"Hello team, The bay where I parked the cycle never confirmed that I had returned it.",station
+70873,"Hi, There is a $12.00 fee on my statement that I do not recognize. This is the second time.",billing
+70874,Tehre were no bikes available at Union Station this morning.,station
+70875,"Hi, I am not happy with the service.",bike_fault
+70876,I cancelled my pass but I was still billed this month. I walked to the corner of Liberty Village and every slot was taken. Thanks.,billing
+70877,I walked to the corner of High Park and every slot was taken. Thanks.,station
+70878,"Hi, I was charged twice for my ride on Tuesday. Thanks.",billing
+70879,"Hi, The seat on bike 5950 will not stay up and keeps sliding down. This is the second time.",bike_fault
+70880,"Hello team, The bell is missing and the handlebar is loose. Please advise.",bike_fault
+70881,"Good morning, I walked to the corner of Union Station and every slot was taken. Thanks.",station
+70882,Can I transfer my plan to my partner? Thanks.,account
+70883,Plesae look into this as soon as possible. Please advise.,station
+70884,"Good morning, Please look into this as soon as possible.",billing
+70885,"Hi, Is it normal that my subscription cost went up without notice? Please advise.",billing
+70886,The pedal fell off after I rode it for a few blocks.,bike_fault
+70887,"Hi, It was hard to push the cranks around, like something was stuck.",bike_fault
+70888,"Hello team, The post that locks the bike clicks but never lets go. Thanks.",station
+70889,The front light is broken so the bike is unsafe at night. I am being asked to pay for a trip I never finished. Thank you.,bike_fault
+70890,"To whom it may concern, The kickstand snapped and the bicycle keeps falling over. Thank you.",bike_fault
+70891,"To whom it may concern, The dock at Liberty Village would not release the bike.",station
+70892,"To whom it may concern, The gears will not shift on bike 6144. Thanks.",bike_fault
+70893,"Hello team, I never got the verification code on my phone. Thanks.",account
+70894,The bay where I parked the cycle never confirmed that I had returned it.,station
+70895,"Hi, The dock at Liberty Village would not release the bike. I am being asked to pay for a trip I never finished.",station
+70896,How do I delete my account and my data?,account
+70897,"Good morning, This happened again today.",station
+70898,"Hi, There were no bikes available at Union Station this morning.",station
+70899,"Hi, Nothing was left to ride near High Park during rush hour. Thanks.",station
+70900,"Hello team, I am not happy with the service.",station
+70901,I would like to pause my plan while I am away for the summer. Please advise.,account
+70902,"To whom it may concern, The chain came off during my ride. The station at Liberty Village is full and I could not return my bike.",bike_fault
+70903,"To whom it may concern, The rear tire on bike 3468 was flat when I unlocked it. Please advise.",bike_fault
+70904,I cancelled my pass but I was still billed this month.,billing
+70905,"Good morning, How do I delete my account and my data?",account
+70906,"Hi, My invoice for July does not match the rides I took. This is the second time.",billing
+70907,"To whom it may concern, Can I transfer my plan to my partner? Please advise.",account
+70908,"Good morning, The chain came off during my ride. Please advise.",bike_fault
+70909,"Good morning, The app says my phone number is already in use. Thanks.",account
+70910,"Good morning, I am being asked to pay for a trip I never finished. Thank you.",billing
+70911,"Hello team, The amount taken from my bank is higher than what the app promised.",billing
+70912,The bay where I parked the ccyle never confirmed that I had returned it.,station
+70913,"Good morning, The brakes on bike 4517 are squeaking and feel weak. Please advise.",bike_fault
+70914,"Hello team, It was hard to push the cranks around, like something was stuck.",bike_fault
+70915,"Good morning, My credit card was billed $12.00 but the ride only lasted 32 minutes.",billing
+70916,My invoice for May does not match the rides I took.,billing
+70917,"Hi, Can I transfer my plan to my partner? Thanks.",account
+70918,"Good morning, Nothing works the way it should.",station
+70919,"To whom it may concern, Nothing was left to ride near Riverdale Park during rush hour. Why was I charged an unlock fee when I have an annual membership?",station
+70920,"Hi, The bell is missing and the handlebar is loose.",bike_fault
+70921,"To whom it may concern, I am not happy with the service.",bike_fault
+70922,I cannot log in to the app after the update. Thank you.,account
+70923,"Hello team, How do I delete my account and my data?",account
+70924,The stand near Bloor and Bathurst has an unreadable panel. Thank you.,station
+70925,I walked to the corner of Queen and Spadina and every slot was taken. Please change the email address on my account.,station
+70926,Why was I charged an unlock fee when I have an annual membership?,billing
+70927,"Good morning, This happened again today. Thanks.",bike_fault
+70928,The stand near Distillery District has an unreadable panel. Can I transfer my plan to my partner? Please advise.,station
+70929,"Good morning, The pedal fell off after I rode it for a few blocks. Thank you.",bike_fault
+70930,"Hi, It was hard to push the cranks around, like something was stuck. Thank you.",bike_fault
+70931,"To whom it may concern, Nothing was left to ride near Queen and Spadina during rush hour. Thanks.",station
+70932,I was charged twice for my ride on Saturday. Please advise.,billing
+70933,"Good morning, The app says my phone number is already in use. This is the second time.",account
+70934,The deposit hold on my card has not been released yet.,billing
+70935,"Hi, Nothing was left to ride near Liberty Village during rush hour. The front light is broken so the bike is unsafe at night. Please advise.",station
+70936,"To whom it may concern, It was hard to push the cranks around, like something was stuck. Thank you.",bike_fault
+70937,The dock light stayed red and my bike would not lock in.,station
+70938,"Hi, It was hard to push the cranks around, like something was stuck. Thanks.",bike_fault
+70939,The wheel wobbles and the steering feels unsafe. Thanks.,bike_fault
+70940,The stand near Harbourfront has an unreadable panel.,station
+70941,"Good morning, I never got the verification code on my phone. Please advise.",account
+70942,"Hello team, I walked to the corner of Union Station and every slot was taken. The kickstand snapped and the bicycle keeps falling over.",station
+70943,"Good morning, Somebody deducted money from me again after I returned the cycle on time. This is the second time.",billing
+70944,"To whom it may concern, The deposit hold on my card has not been released yet. Please advise.",billing
+70945,"To whom it may concern, I am being asked to pay for a trip I never finished.",billing
+70946,"Hi, The chain came off during my ride. Please advise.",bike_fault
+70947,"Hello team, My invoice for September does not match the rides I took. Thank you.",billing
+70948,"Hi, I would like to pause my plan while I am away for the summer.",account
+70949,I need help with my last ride.,bike_fault
+70950,The front light is broken so the bike is unsafe at night. Please advise.,bike_fault
+70951,"Hi, My credit card was billed $4.00 but the ride only lasted 27 minutes.",billing
+70952,Please look into this as soon as possible. Please advise.,bike_fault
+70953,"Hello team, The gears will not shift on bike 8392.",bike_fault
+70954,"Hi, The brakes on bike 4762 are squeaking and feel weak.",bike_fault
+70955,"Good morning, My credit card was billed $12.00 but the ride only lasted 29 minutes. Thanks.",billing
+70956,"Hello team, The stand near Queen and Spadina has an unreadable panel. This is the second time.",station
+70957,"Hi, My profile name is spelled wrong.",account
+70958,The amount taken from my bank is higher than what the app promised. Thank you.,billing
+70959,"To whom it may concern, Somebody deducted money from me agian after I returned the cycle on time. Thanks.",billing
+70960,"To whom it may concern, The terminal at Union Station does not accept my code.",station
+70961,"Hi, The front light is broken so the bike is unsafe at night. This is the second time.",bike_fault
+70962,Why was I chagred an unlock fee when I have an annual membership? Please advise.,billing
+70963,"To whom it may concern, I am being asked to pay for a trip I never finished. Thank you.",billing
+70964,"To whom it may concern, My membership shows as expired but I renewed it.",account
+70965,"To whom it may concern, The stand near Distillery District has an unreadable panel.",station
+70966,"To whom it may concern, The cycle pulled to one side the whole way and I nearly fell.",bike_fault
+70967,"Hi, I was charged twice for my ride on Sunday.",billing
+70968,"Hi, The sign-in screen keeps going in circles. I was charged twice for my ride on Monday.",account
+70969,The rear tire on bike 2426 was flat when I unlocked it. This is the second time.,bike_fault
+70970,"Good morning, The seat on bike 8875 will not stay up and keeps sliding down. Thank you.",bike_fault
+70971,Nothing was left to ride near Liberty Village during rush hour. The wheel wobbles and the steering feels unsafe. Thanks.,station
+70972,"Good morning, This happened again today. This is the second time.",account
+70973,"Hello team, Please refund the overage charge from Sunday.",billing
+70974,"Good morning, The terminal at High Park does not accept my code. Thanks.",station
+70975,"Hi, This happened again today. Thank you.",bike_fault
+70976,"Hello team, The sign-in screen keeps going in circles. The amount taken from my bank is higher than what the app promised. Thanks.",account
+70977,"Good morning, The kickstand snapped and the bicycle keeps falling over.",bike_fault
+70978,"Hi, The wheel wobbles and the steering feels unsafe. Please advise.",bike_fault
+70979,"Good morning, I need help with my last ride. Please advise.",station
+70980,"Hello team, Please look into this as soon as possible. Thanks.",account
+70981,Something is wrong and I do not know who to ask.,station
+70982,Please look into this as soon as possible. This is the second time.,station
+70983,I am not happy with the service. This is the sceond time.,billing
+70984,"To whom it may concern, The gears will not shift on bike 8325. Plesae advise.",bike_fault
+70985,"Hi, Can you add more docks at Liberty Village? It is always full. Thank you.",station
+70986,"Hello team, The deposit hold on my card has not been released yet. The gears will not shift on bike 5436. Please advise.",billing
+70987,I am not happy with the service. Please advise.,account
+70988,"To whom it may concern, I need help with my last ride.",account
+70989,"To whom it may concern, Nothing works the way it should. Please advise.",station
+70990,"To whom it may concern, The seat on bike 5449 will not stay up and keeps sliding down.",bike_fault
+70991,My profile name is spelled wrong. Please advise.,account
+70992,"Hello team, The station at High Park is full and I could not return my bike. Something rattles loudly every time I go over a bump. Thank you.",station
+70993,Can you add more dcoks at Bloor and Bathurst? It is always full. Thank you.,station
+70994,The receipt for my monthly pass shows the wrong price. Please advise.,billing
+70995,"Hi, The dock at Bloor and Bathurst would not release the bike. Please advise.",station
+70996,"Good morning, I want to switch from a monthly pass to an annual membership.",account
+70997,"Hi, My credit card was billed $2.50 but the ride only lasted 18 minutes. Thank you.",billing
+70998,The pedal fell off after I rode it for a few blocks. Thank you.,bike_fault
+70999,"To whom it may concern, Something rattles loudly every time I go over a bump. Thanks.",bike_fault
+71000,"Good morning, My profile name is spelled wrong.",account
+71001,My credit card was billed $15.00 but the ride only lasted 38 minutes. Please advise.,billing
+71002,"To whom it may concern, The station at Riverdale Park is full and I could not return my bike. Thanks.",station
+71003,The bay where I parked the cycle never confirmed that I had returned it. I cannot log in to the app after the update. Thank you.,station
+71004,"Hi, The terminal at Liberty Village does not accept my code. Thank you.",station
+71005,"Hello team, I am being asked to pay for a trip I never finished.",billing
+71006,Can I transfer my plan to my partner?,account
+71007,My invoice for August does not match the rides I took. Thanks.,billing
+71008,I want to switch from a monthly pass to an annual membership. Please advise.,account
+71009,My invoice for August does not match the rides I took. Please advise.,billing
+71010,"Hello team, The terminal at Union Station does not accept my code. My profile name is spelled wrong.",station
+71011,"Good morning, The bell is missing and the handlebar is loose. Thanks.",bike_fault
+71012,"Good morning, The front light is broken so the bike is unsafe at night.",bike_fault
+71013,My membership shows as expired but I renewed it. Thanks.,account
+71014,"Hello team, Something rattles loudly every time I go over a bump. This is the second time.",bike_fault
+71015,The bell is missing and the handlebar is loose. This is the second time.,bike_fault
+71016,The dock light stayed red and my bike would not lock in. This is the second time.,station
+71017,"Good morning, My credit card was billed $15.00 but the ride only lasted 31 minutes.",billing
+71018,"Good morning, The kiosk screen at Distillery District is frozen.",station
+71019,I never got the verification code on my phone.,account
+71020,Something rattles loudly every time I go over a bump. Please advise.,bike_fault
+71021,My student discount has disappeared from my profile.,account
+71022,There is a $4.00 fee on my statement that I do not recognize.,billing
+71023,"Good morning, The bell is missing and the handlebar is loose. This is the second time.",bike_fault
+71024,Somebody deducted money from me again after I returned the cycle on time.,billing
+71025,"To whom it may concern, My credit card was billed $15.00 but the ride only lasted 19 minutes.",billing
+71026,"Good morning, The bay where I parked the cycle never confirmed that I had returned it.",station
+71027,Something is wrong and I do not know who to ask.,billing
+71028,Can I transfer my plan to my partner?,account
+71029,"Good morning, Can you add more docks at High Park? It is awlays full.",station
+71030,The bell is missing and the handlebar is loose. This is the second time.,bike_fault
+71031,"Good morning, The post that locks the bike clicks but never lets go. This is the second time.",station
+71032,"Good morning, Somebody deducted money from me again after I returned the cycle on time.",billing
+71033,The station at Harbourfront is full and I could not return my bike. Thank you.,station
+71034,Please change the email address on my account. This is the second time.,account
+71035,I want to switch from a monthly pass to an annual membership.,account
+71036,"Good morning, There is a $15.00 fee on my statement that I do not recognize. The bay where I parked the cycle never confirmed that I had returned it. Thank you.",billing
+71037,The deposit hold on my card has not been released yet.,billing
+71038,The bay where I parked the cycle never confirmed that I had reutrned it. Thanks.,station
+71039,"Good morning, The pedal fell off after I rode it for a few blocks. Thanks.",bike_fault
+71040,"To whom it may concern, How do I delete my account and my data? The post that locks the bike clicks but never lets go.",account
+71041,The dock light stayed red and my bike would not lock in. Thanks.,station
+71042,Something is wrong and I do not know who to ask. Thank you.,station
+71043,"Hi, The station at Queen and Spadina is full and I could not return my bike.",station
+71044,"Good morning, I cannot log in to the app after the update.",account
+71045,The gears will not shift on bike 3305. Thank you.,bike_fault
+71046,"Hi, Nothing was left to ride near Union Station during rush hour. This is the second time.",station
+71047,"Good morning, The receipt for my monthly pass shows the wrong price. Please advise.",billing
+71048,"Good morning, I never got the verification code on my phone. The wheel wobbles and the steering feels unsafe. This is the second time.",account
+71049,"Hi, My student discount has disappeared from my profile. Please advise.",account
+71050,My credit card was billed $4.00 but the ride only lasted 13 minutes.,billing
+71051,"To whom it may concern, I am not happy with the service. Please advise.",bike_fault
+71052,"Hello team, I want to switch from a monthly pass to an annual membership. This is the second time.",account
+71053,"Good morning, The kiosk screen at Queen and Spadina is frozen. Thanks.",station
+71054,"Good morning, It was hard to push the cranks around, like something was stuck. Please advise.",bike_fault
+71055,"It was hard to push the cranks around, like something was stuck. Thank you.",bike_fault
+71056,"Hi, There were no bikes available at Liberty Village this morning. This is the second time.",station
+71057,The terminal at Harbourfront does not accept my code.,station
+71058,I am being asked to pay for a trip I never finished.,billing
+71059,"Hello team, This happened again today. Thanks.",bike_fault
+71060,I cannot log in to the app after the update. Thank you.,account
+71061,I never got the verification code on my phone.,account
+71062,The stand near Distillery District has an unreadable panel. Thanks.,station
+71063,"Good morning, I cannot log in to the app after the update. The front light is broken so the bike is unsafe at night. Thank you.",account
+71064,"Good morning, The terminal at Liberty Village does not accept my code. Thank you.",station
+71065,"To whom it may concern, I cannot log in to the app after the update. This is the second time.",account
+71066,"Hi, The front light is broken so the bike is unsafe at night. Please advise.",bike_fault
+71067,The deposit hold on my card has not been released yet. This is the second time.,billing
+71068,"Hello team, I was charged twice for my ride on Saturday. Thank you.",billing
+71069,"To whom it may concern, The dock at Union Station would not release the bike. This is the second time.",station
+71070,"Good morning, I am being asked to pay for a trip I never finished. Thank you.",billing
+71071,"Hello team, Can I transfer my plan to my partner? Thank you.",account
+71072,"Good morning, My credit card was billed $4.00 but the ride only lasted 33 minutes. Please advise.",billing
+71073,"Hi, I would like to pause my plan while I am away for the summer.",account
+71074,"To whom it may concern, The rear tire on bike 2421 was flat when I unlocked it. Please advise.",bike_fault
+71075,"Hi, The receipt for my monthly pass shows the wrong price. Thanks.",billing
+71076,"Hi, The gears will not shift on bike 5373.",bike_fault
+71077,"Good morning, I cancelled my pass but I was sitll billed this month. Please advise.",billing
+71078,"Good morning, This happened again today. Please advise.",billing
+71079,"Hello team, I am bieng asked to pay for a trip I never finished.",billing
+71080,My membership shows as expired but I renewed it.,account
+71081,The seat on bike 5854 will not stay up and keeps sliding down. This is the second time.,bike_fault
+71082,The kickstand snapped and the bicycle keeps falling over.,bike_fault
+71083,I need help with my last ride. Thanks.,billing
+71084,Is it normal that my subscription cost went up without notice?,billing
+71085,"Hello team, The dock at High Park wolud not release the bike.",station
+71086,"Hello team, The front light is broken so the bike is unsafe at night.",bike_fault
+71087,"Good morning, Please look into this as soon as possible. Please advise.",bike_fault
+71088,"Hello team, I am being asked to pay for a trip I never finished. Please advise.",billing
+71089,"To whom it may concern, The dock at Union Station would not release the bike. Thanks.",station
+71090,"To whom it may concern, I cannot log in to the app after the update. Please advise.",account
+71091,The seat on bike 6530 will not stay up and keeps sliding down. The amount taken from my bank is higher than what the app promised.,bike_fault
+71092,"Good morning, The bell is missing and the handlebar is loose.",bike_fault
+71093,"To whom it may concern, The gears will not shift on bike 9436. Please advise.",bike_fault
+71094,"Good morning, Something is wrong and I do not know who to ask.",billing
+71095,"Good morning, The rear tire on bike 8212 was flat when I unlocked it.",bike_fault
+71096,"To whom it may concern, I want to switch from a monthly pass to an annual membership. The post that locks the bike clicks but never lets go. Thank you.",account
+71097,"Good morning, My credit card was billed $15.00 but the ride only lasted 22 minutes. Thanks.",billing
+71098,"To whom it may concern, The app says my phone number is already in use. Please advise.",account
+71099,"Hello team, My invoice for August does not match the rides I took.",billing
+71100,"Hello team, The front light is broken so the bike is unsafe at night. This is the second time.",bike_fault
+71101,"Hi, The dock at High Park would not release the bike. Thank you.",station
+71102,"Hello team, The wheel wobbles and the steering feels unsafe. Please advise.",bike_fault
+71103,"Hello team, I forgot my password and the reset email never arrived.",account
+71104,"Good morning, I walked to the corner of High Park and every slot was taken. Thank you.",station
+71105,"Good morning, Nothing was left to ride near Riverdale Park during rush hour.",station
+71106,The gears will not shift on bike 5416. Please advise.,bike_fault
+71107,"Good morning, I am being asked to pay for a trip I never finished. I forgot my password and the reset email never arrived. Thank you.",billing
+71108,"Hi, The dock at Bloor and Bathurst would not release the bike. Thank you.",station
+71109,"To whom it may concern, Is it normal that my subscription cost went up without notice? Thanks.",billing
+71110,"Hello team, My membership shows as expired but I renewed it.",account
+71111,My membership shows as expired but I renewed it. The brkaes on bike 9290 are squeaking and feel weak.,account
+71112,"Hello team, The gears will not shift on bike 3246. Please advise.",bike_fault
+71113,"Hello team, The bay where I parked the cycle never confirmed that I had returned it. Thanks.",station
+71114,"To whom it may concern, The post that locks the bike clicks but never lets go. Please advise.",station
+71115,"Hi, It was hard to push the cranks around, like something was stuck.",bike_fault
+71116,"To whom it may concern, Somebody deducted money from me again after I returned the cycle on time. The sign-in screen keeps going in circles. This is the second time.",billing
+71117,"Hi, This happened again today.",bike_fault
+71118,"Good morning, It was hard to push the cranks around, like something was stuck. Thanks.",bike_fault
+71119,"Good morning, The station at High Park has been empty all week. Thanks.",station
+71120,The station at High Park is full and I could not return my bike. My profile name is spelled wrong. Thank you.,station
+71121,"To whom it may concern, Please look into this as soon as possible. Please advise.",billing
+71122,I would like to pause my plan while I am away for the summer. Please advise.,account
+71123,"To whom it may concern, I cancelled my pass but I was still billed this month. Please advise.",billing
+71124,"Hi, My invoice for August does not match the rides I took. Please advise.",billing
+71125,"Good morning, Is it normal that my subscription cost went up without notice? This is the second time.",billing
+71126,"Hello team, It was hard to push the cranks around, like something was stuck. How do I delete my account and my data? Thanks.",bike_fault
+71127,"Hi, I forgot my password and the reset email never arrived.",account
+71128,"To whom it may concern, I walked to the corner of Union Station and every slot was taken.",station
+71129,"Hi, Something rattles loudly every time I go over a bump.",bike_fault
+71130,I need help with my last ride. Thank you.,account
+71131,"Hello team, My student discount has disappeared from my profile. Thank you.",account
+71132,The station at High Park has been empty all week.,station
+71133,"Hi, The dock at Liberty Village would not release the bike. This is the second time.",station
+71134,"Hello team, I cannot log in to the app after the update. This is the second time.",account
+71135,The receipt for my monthly pass shows the wrong price. Thanks.,billing
+71136,The station at Harbourfront has been empty all week. Please advise.,station
+71137,Please look into this as soon as possible.,station
+71138,"To whom it may concern, This happened again today. This is the second time.",bike_fault
+71139,"Hi, This happened again today. Please advise.",bike_fault
+71140,"Good morning, The wheel wobbles and the steering feels unsafe. Thank you.",bike_fault
+71141,"To whom it may concern, The app says my phone number is already in use. Thanks.",account
+71142,I cannot log in to the app afetr the update. Thanks.,account
+71143,"Hello team, Please refund the overage charge from last week. My membership shows as expired but I renewed it. Thanks.",billing
+71144,The terminal at High Park does not accept my code.,station
+71145,"To whom it may concern, There were no bikes aavilable at Bloor and Bathurst this morning.",station
+71146,"Hi, I need help with my last ride.",bike_fault
+71147,"To whom it may concern, The cycle pulled to one side the whole way and I nearly fell. Please advise.",bike_fault
+71148,"Hello team, The cycle pulled to one side the whole way and I nearly fell. Thanks.",bike_fault
+71149,"Hi, Nothing was left to ride near Liberty Village during rush hour.",station
+71150,"To whom it may concern, The wheel wobbles and the steering feels unsafe. Please advise.",bike_fault
+71151,"To whom it may concern, Can you add more docks at Bloor and Bathurst? It is always full. Please advise.",station
+71152,"Good morning, The stand near Riverdale Park has an unreadable panel. Thanks.",station
+71153,"Hi, I cannot log in to the app after the update. The terminal at High Park does not accept my code. Thanks.",account
+71154,The kiosk screen at Harbourfront is frozen.,station
+71155,"Hello team, I cancelled my pass but I was still billed this month.",billing
+71156,"To whom it may concern, My credit card was billed $12.00 but the ride only lasted 36 minutes.",billing
+71157,"Hi, There were no bikes available at Distillery District this morning. Please advise.",station
+71158,I cancelled my pass but I was still billed this month.,billing
+71159,"Hi, The wheel wobbles and the steering feels unsafe. There were no bikes available at Queen and Spadina this morning. Thank you.",bike_fault
+71160,The gears will not shift on bike 4987. Thanks.,bike_fault
+71161,"Hello team, The receipt for my monthly pass shows the wrong price.",billing
+71162,"Hi, I was charged twice for my ride on Monday. This is the second time.",billing
+71163,Is it normal that my subscription cost went up without notice? The wheel wobbles and the steering feels unsafe. Please advise.,billing
+71164,"Hello team, The deposit hold on my card has not been released yet. Thank you.",billing
+71165,I never got the verification code on my phone.,account
+71166,The chain came off during my ride. This is the second time.,bike_fault
+71167,"Hi, My membership shows as expired but I renewed it. Thanks.",account
+71168,"Good morning, The deposit hold on my card has not been released yet. This is the second time.",billing
+71169,The dock at Liberty Village would not release the bike.,station
+71170,The cycle pulled to one side the whole way and I nearly fell. My credit card was billed $4.00 but the ride only lasted 8 minutes. This is the second time.,bike_fault
+71171,"Hello team, Nothing was left to ride near Riverdale Park during rush hour. The gears will not shift on bike 6893. Thank you.",station
+71172,"Good morning, Nothing works the way it should. Thank you.",account
+71173,"Hi, The rear tire on bike 7753 was flat when I unlocked it.",bike_fault
+71174,"Good morning, The station at Queen and Spadina has been empty all week.",station
+71175,This happened again today. This is the second time.,billing
+71176,"Good morning, The kiosk screen at Riverdale Park is frozen. This is the second time.",station
+71177,"Hi, The front light is broken so the bike is unsafe at night. This is the second time.",bike_fault
+71178,"Good morning, I am being asked to pay for a trip I never finished. Thanks.",billing
+71179,The chain came off during my ride. This is the second time.,bike_fault
+71180,"Hello team, I am not happy with the service. This is the second time.",billing
+71181,"Good morning, There were no bikes available at Harbourfront this morning. Thanks.",station
+71182,"Hello team, The bell is missing and the handlebar is loose. Thnak you.",bike_fault
+71183,"Hello team, The rear tire on bike 4071 was flat when I unlocked it.",bike_fault
+71184,"Hello team, The dock light stayed red and my bike would not lock in. Thank you.",station
+71185,"Hi, The pedal fell off after I rode it for a few blocks. I was charged twice for my ride on Tuesday. Thanks.",bike_fault
+71186,I cannot log in to the app after the update.,account
+71187,There were no bikes available at Bloor and Bathurst this morning. Thanks.,station
+71188,"Hi, The bay where I parked the cycle never confirmed that I had returned it. The seat on bike 5731 will not stay up and keeps sliding down. Please advise.",station
+71189,Somebody deudcted money from me again after I returned the cycle on time. Thank you.,billing
+71190,Something rattles loudly every time I go over a bump.,bike_fault
+71191,"Hello team, The pedal fell off after I rode it for a few blocks.",bike_fault
+71192,"Hello team, The station at Liberty Village is full and I could not return my bike. Thanks.",station
+71193,"Hello team, Why was I charged an unlock fee when I have an annual membership? This is the second time.",billing
+71194,"To whom it may concern, The receipt for my monthly pass shows the wrong price. Thanks.",billing
+71195,The kiosk screen at Bloor and Bathurst is frozen. Please advise.,station
+71196,The wheel wobbles and the steering feels unsafe. This is the second time.,bike_fault
+71197,"Good morning, The wheel wobbles and the steering feels unsafe.",bike_fault
+71198,"Hello team, Why was I charged an unlock fee when I have an annual membership?",billing
+71199,"To whom it may concern, The deposit hold on my card has not been released yet.",billing
