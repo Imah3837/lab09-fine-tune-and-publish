@@ -1,14 +1,12 @@
 import json
 
-from sklearn.metrics import (
-    accuracy_score,
-    f1_score,
-    confusion_matrix,
-    ConfusionMatrixDisplay,
-)
-
 import matplotlib.pyplot as plt
-
+from sklearn.metrics import (
+    ConfusionMatrixDisplay,
+    accuracy_score,
+    confusion_matrix,
+    f1_score,
+)
 
 # Placeholder example values
 y_true = [

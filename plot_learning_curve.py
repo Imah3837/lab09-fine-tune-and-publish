@@ -1,5 +1,5 @@
-import pandas as pd
 import matplotlib.pyplot as plt
+import pandas as pd
 
 df = pd.read_csv("reports/results.csv")
 
@@ -26,9 +26,6 @@ plt.ylabel("Accuracy")
 plt.legend()
 plt.grid(True)
 
-plt.savefig(
-    "reports/learning_curve.png",
-    bbox_inches="tight"
-)
+plt.savefig("reports/learning_curve.png", bbox_inches="tight")
 
 print("learning_curve.png saved")

@@ -1,14 +1,12 @@
 import pandas as pd
 import torch
-
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import LabelEncoder
-
 from transformers import (
-    AutoTokenizer,
     AutoModelForSequenceClassification,
-    TrainingArguments,
+    AutoTokenizer,
     Trainer,
+    TrainingArguments,
 )
 
 MODEL_NAME = "distilbert-base-uncased"
@@ -31,9 +29,7 @@ class TicketDataset(torch.utils.data.Dataset):
             for key, val in self.encodings.items()
         }
 
-        item["labels"] = torch.tensor(
-            self.labels[idx]
-        )
+        item["labels"] = torch.tensor(self.labels[idx])
 
         return item
 
@@ -46,9 +42,7 @@ def prepare_data():
 
     le = LabelEncoder()
 
-    df["label_id"] = le.fit_transform(
-        df["label"]
-    )
+    df["label_id"] = le.fit_transform(df["label"])
 
     train_df, temp_df = train_test_split(
         df,
@@ -68,11 +62,9 @@ def prepare_data():
 
 
 def train_head_only():
-    train_df, valid_df, test_df, le = prepare_data()
+    train_df, valid_df, _test_df, le = prepare_data()
 
-    tokenizer = AutoTokenizer.from_pretrained(
-        MODEL_NAME
-    )
+    tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME)
 
     model = AutoModelForSequenceClassification.from_pretrained(
         MODEL_NAME,
@@ -121,11 +113,9 @@ def train_head_only():
 
 
 def train_full_finetune():
-    train_df, valid_df, test_df, le = prepare_data()
+    train_df, valid_df, _test_df, le = prepare_data()
 
-    tokenizer = AutoTokenizer.from_pretrained(
-        MODEL_NAME
-    )
+    tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME)
 
     model = AutoModelForSequenceClassification.from_pretrained(
         MODEL_NAME,

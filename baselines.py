@@ -1,9 +1,8 @@
-import pandas as pd
 
-from sklearn.metrics import accuracy_score
-from sklearn.pipeline import Pipeline
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import accuracy_score
+from sklearn.pipeline import Pipeline
 
 from prepare import create_split
 
@@ -34,9 +33,7 @@ def tfidf_baseline(train_df, valid_df):
         train_df["label"],
     )
 
-    predictions = model.predict(
-        valid_df["text"]
-    )
+    predictions = model.predict(valid_df["text"])
 
     accuracy = accuracy_score(
         valid_df["label"],

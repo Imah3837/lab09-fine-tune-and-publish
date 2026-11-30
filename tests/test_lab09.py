@@ -1,18 +1,16 @@
 import sys
 from pathlib import Path
 
-sys.path.append(
-    str(Path(__file__).resolve().parent.parent)
-)
+sys.path.append(str(Path(__file__).resolve().parent.parent))
 
 from transformers import (
-    AutoTokenizer,
     AutoModelForSequenceClassification,
+    AutoTokenizer,
 )
 
-from prepare import create_split, sample_train_data
 from baselines import majority_baseline, tfidf_baseline
 from finetune import TicketDataset
+from prepare import create_split, sample_train_data
 
 
 def test_create_split_sizes():
@@ -26,11 +24,7 @@ def test_create_split_sizes():
 def test_split_total_rows():
     train_df, valid_df, test_df = create_split()
 
-    total = (
-        len(train_df)
-        + len(valid_df)
-        + len(test_df)
-    )
+    total = len(train_df) + len(valid_df) + len(test_df)
 
     assert total == 1200
 
@@ -80,9 +74,7 @@ def test_tokenizer_works():
         "distilbert-base-uncased"
     )
 
-    tokens = tokenizer(
-        "The bike has a flat tire"
-    )
+    tokens = tokenizer("The bike has a flat tire")
 
     assert "input_ids" in tokens
 
