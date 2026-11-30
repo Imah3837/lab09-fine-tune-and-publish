@@ -111,6 +111,11 @@ def train_head_only():
     print("\nHEAD ONLY RESULTS")
     print(results)
 
+    trainer.save_model("./results_head")
+    tokenizer.save_pretrained("./results_head")
+
+    print("\nSaved model to results_head/")
+
 
 def train_full_finetune():
     train_df, valid_df, _test_df, le = prepare_data()
@@ -159,6 +164,11 @@ def train_full_finetune():
 
     print("\nFULL FINETUNE RESULTS")
     print(results)
+
+    trainer.save_model("./results_full")
+    tokenizer.save_pretrained("./results_full")
+
+    print("\nSaved model to results_full/")
 
 
 if __name__ == "__main__":

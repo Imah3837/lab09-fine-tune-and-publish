@@ -1,4 +1,33 @@
+# Python
 __pycache__/
 *.pyc
+
+# Virtual environments
 .env
-.venv
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Training outputs
+results_head/
+results_full/
+results/
+
+# Model files
+*.safetensors
+*.bin
+
+# Reports generated during experiments
+reports/final.json
+reports/confusion_matrix.png
+reports/results.csv
+reports/learning_curve.png
+
+# Operating system files
+.DS_Store
+Thumbs.db

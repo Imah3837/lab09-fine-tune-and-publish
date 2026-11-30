@@ -1,0 +1,11 @@
+torch
+transformers
+accelerate
+tokenizers
+huggingface_hub
+safetensors
+gradio
+numpy
+pandas
+scikit-learn
+matplotlib
